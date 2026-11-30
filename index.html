@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReCircuit — Smart E-Waste &amp; Critical Mineral Recovery (UN SDG 12)</title>
+  <meta name="description" content="Turn your junk drawer into an urban mine. Search 36 household items, model recoverable gold & cobalt, run a 15-second triage, and print a certified drop-off manifest. Aligned with UN SDG 12." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -39,14 +40,14 @@
   <!-- Glass Architectural Header -->
   <header class="sticky top-0 z-40 glass-header border-b hairline no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-3 min-w-0 group">
+      <a href="index.html" class="flex items-center gap-3 shrink-0 group">
         <div class="w-9 h-9 rounded-lg bg-obsidian text-limeaccent flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
           <i data-lucide="orbit" class="w-4 h-4"></i>
         </div>
-        <div class="min-w-0">
+        <div class="shrink-0">
           <div class="flex items-center gap-2">
             <span class="font-bold text-ink tracking-tight text-base">ReCircuit</span>
-            <span class="font-code text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-obsidian text-limeaccent">SDG 12</span>
+            <span class="font-code text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-obsidian text-limeaccent whitespace-nowrap">SDG 12</span>
           </div>
         </div>
       </a>
@@ -98,20 +99,53 @@
     </div>
   </header>
 
+  <!-- Live E-Waste Ticker Bar -->
+  <div class="ticker-bar border-b hairline bg-obsidian text-white py-1.5 overflow-hidden no-print">
+    <div class="ticker-track text-[11px] font-code">
+      <div class="flex items-center gap-8 px-4">
+        <span class="flex items-center gap-2 shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-vermilion pulse-dot"></span>GLOBAL E-WASTE YTD (65 Mt/YR PACE):</span>
+        <span class="text-limeaccent font-semibold shrink-0" id="live-ewaste-counter">0.000000 Mt</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">22.3% FORMALLY RECYCLED (UN GEM 2024)</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="text-amber-300 shrink-0">$91B IN METALS DISCARDED ANNUALLY</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">240+ BATTERY FIRES/YEAR IN WASTE TRUCKS</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="text-limeaccent shrink-0">PCBs ARE 100× RICHER THAN NATURAL ORE</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">82 Mt PROJECTED BY 2030</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="flex items-center gap-2 shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-vermilion pulse-dot"></span>GLOBAL E-WASTE YTD (65 Mt/YR PACE):</span>
+        <span class="text-limeaccent font-semibold shrink-0" id="live-ewaste-counter-dup">0.000000 Mt</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">22.3% FORMALLY RECYCLED (UN GEM 2024)</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="text-amber-300 shrink-0">$91B IN METALS DISCARDED ANNUALLY</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">240+ BATTERY FIRES/YEAR IN WASTE TRUCKS</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="text-limeaccent shrink-0">PCBs ARE 100× RICHER THAN NATURAL ORE</span>
+        <span class="text-neutral-400 shrink-0">•</span>
+        <span class="shrink-0">82 Mt PROJECTED BY 2030</span>
+      </div>
+    </div>
+  </div>
+
   <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 w-full space-y-12">
 
     <!-- Asymmetric Editorial Hero + Obsidian Telemetry Bento -->
     <section class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
       <!-- Editorial Left (7 cols) -->
-      <div class="lg:col-span-7 flex flex-col justify-between bg-white rounded-2xl border hairline p-6 sm:p-9 shadow-xs">
+      <div class="lg:col-span-7 flex flex-col justify-between bg-white rounded-2xl border hairline p-6 sm:p-9 shadow-xs reveal-left relative z-20">
         <div>
           <div class="inline-flex items-center gap-2 font-code text-[11px] uppercase tracking-[0.14em] text-neutral-500 mb-4">
-            <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+            <span class="w-2 h-2 rounded-full bg-emerald-600 pulse-dot"></span>
             <span>UN SDG 12.4 &amp; 12.5 · CIRCULAR INTELLIGENCE</span>
           </div>
 
           <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-normal text-ink leading-[1.05]">
-            Turn your junk drawer into an <span class="italic text-forest">urban mine</span>.
+            Turn your junk drawer into an <span class="italic text-gradient-forest">urban mine</span>.
           </h1>
 
           <p class="mt-4 text-neutral-600 text-sm sm:text-[15px] leading-relaxed max-w-xl">
@@ -119,20 +153,24 @@
           </p>
         </div>
 
-        <!-- Integrated Search Form -->
-        <div class="mt-7 space-y-3">
-          <form action="lookup.html" method="GET" class="relative flex items-center">
+        <!-- Integrated Live Search Form with Instant Dropdown Preview -->
+        <div class="mt-7 space-y-3 relative">
+          <form action="lookup.html" method="GET" class="relative flex items-center" autocomplete="off">
             <i data-lucide="search" class="w-4 h-4 text-neutral-400 absolute left-4 pointer-events-none"></i>
             <input
+              id="hero-live-search"
               type="text"
               name="q"
-              placeholder="What are you discarding? (vape, smartphone, swollen battery, CFL, router)..."
+              placeholder="Type any item, element (Au, Co), or hazard (vape, swollen, CFL)..."
               class="w-full pl-11 pr-28 py-3.5 rounded-xl bg-paper border hairline text-ink text-sm placeholder:text-neutral-400 focus:bg-white focus:outline-none focus:border-ink transition"
             />
             <button type="submit" class="absolute right-2 px-4 py-2 rounded-lg bg-obsidian text-limeaccent text-xs font-semibold hover:bg-neutral-800 transition">
               Identify →
             </button>
           </form>
+
+          <!-- Live Preview Dropdown -->
+          <div id="hero-search-preview" class="hidden absolute left-0 right-0 top-[54px] z-30 bg-white rounded-xl border hairline shadow-2xl overflow-hidden divide-y divide-[#EFECE5] animate-fade-up"></div>
 
           <div class="flex flex-wrap items-center gap-1.5 text-xs">
             <span class="font-code text-[10px] uppercase tracking-wider text-neutral-400 mr-1">Instant:</span>
@@ -149,7 +187,7 @@
       </div>
 
       <!-- Dark Obsidian Telemetry Card (5 cols) -->
-      <div class="lg:col-span-5 obsidian-grid text-white rounded-2xl p-6 border border-white/10 flex flex-col justify-between shadow-xl">
+      <div class="lg:col-span-5 obsidian-grid text-white rounded-2xl p-6 border border-white/10 flex flex-col justify-between shadow-xl reveal-right">
         <div>
           <div class="flex items-center justify-between pb-3 border-b border-white/10">
             <span class="font-code text-[11px] uppercase tracking-[0.12em] text-neutral-400">GLOBAL E-WASTE TELEMETRY</span>
@@ -159,10 +197,10 @@
           <div class="mt-4">
             <div class="flex items-baseline justify-between mb-1.5">
               <span class="text-xs text-neutral-300">Documented Formal Recycling (2022)</span>
-              <span class="font-code text-lg font-semibold text-limeaccent">22.3%</span>
+              <span class="font-code text-lg font-semibold text-limeaccent counter-animated" data-target="22.3" data-suffix="%" data-decimals="1" data-duration="850">0.0%</span>
             </div>
             <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden flex">
-              <div class="h-full bg-limeaccent" style="width:22.3%"></div>
+              <div class="h-full bg-limeaccent transition-all duration-1000" style="width:22.3%"></div>
               <div class="h-full bg-vermilion/80" style="width:77.7%"></div>
             </div>
             <div class="flex items-center justify-between mt-1.5 font-code text-[10px] text-neutral-400">
@@ -176,21 +214,98 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-3 gap-2.5 pt-4 mt-4 border-t border-white/10">
+        <div class="grid grid-cols-3 gap-2.5 pt-4 mt-4 border-t border-white/10 stagger-children">
           <div class="rounded-lg bg-white/5 border border-white/10 p-2.5">
             <div class="font-code text-[10px] text-neutral-400 uppercase">2023 Mass</div>
-            <div class="font-code text-base font-semibold text-white mt-0.5">65 Mt</div>
+            <div class="font-code text-base font-semibold text-white mt-0.5 counter-animated" data-target="65" data-suffix=" Mt" data-duration="800">0 Mt</div>
             <a href="https://sdgs.un.org/goals/goal12" target="_blank" rel="noopener noreferrer" class="text-[10px] text-neutral-400 hover:text-limeaccent underline">UN DESA</a>
           </div>
           <div class="rounded-lg bg-white/5 border border-white/10 p-2.5">
             <div class="font-code text-[10px] text-neutral-400 uppercase">Metals Value</div>
-            <div class="font-code text-base font-semibold text-white mt-0.5">$91B</div>
+            <div class="font-code text-base font-semibold text-white mt-0.5 counter-animated" data-target="91" data-prefix="$" data-suffix="B" data-duration="900">$0B</div>
             <a href="https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling" target="_blank" rel="noopener noreferrer" class="text-[10px] text-neutral-400 hover:text-limeaccent underline">UNITAR</a>
           </div>
           <div class="rounded-lg bg-white/5 border border-white/10 p-2.5">
             <div class="font-code text-[10px] text-neutral-400 uppercase">Ore Grade</div>
-            <div class="font-code text-base font-semibold text-limeaccent mt-0.5">100×</div>
+            <div class="font-code text-base font-semibold text-limeaccent mt-0.5 counter-animated" data-target="100" data-suffix="×" data-duration="950">0×</div>
             <span class="text-[10px] text-neutral-400">PCBs vs rock</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Did You Know?" Rotating Facts Banner + Exploration Progress -->
+    <section class="grid lg:grid-cols-12 gap-5 reveal">
+      <div class="lg:col-span-7 glass-card rounded-2xl p-5 flex items-start justify-between gap-4">
+        <div class="flex items-start gap-4 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-forest text-limeaccent flex items-center justify-center shrink-0">
+            <i data-lucide="lightbulb" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-code text-[10px] uppercase tracking-[0.14em] text-forest font-semibold mb-1">FIELD INTELLIGENCE · DID YOU KNOW?</div>
+            <p id="rotating-fact" class="text-sm text-neutral-700 leading-relaxed" style="transition: opacity 0.3s ease, transform 0.3s ease">
+              Loading circular fact...
+            </p>
+          </div>
+        </div>
+        <button id="next-fact-btn" type="button" class="p-2 rounded-lg border hairline bg-paper hover:border-ink text-neutral-500 hover:text-ink shrink-0 transition" title="Next Fact">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+
+      <div class="lg:col-span-5 bg-white rounded-2xl border hairline p-5 flex items-center justify-between gap-4" id="exploration-card">
+        <div class="flex items-center gap-3.5">
+          <svg class="w-12 h-12 shrink-0" viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="26" fill="none" stroke="#EFECE5" stroke-width="5" />
+            <circle id="exploration-ring" class="progress-ring-circle" cx="30" cy="30" r="26" fill="none" stroke="#164E3B" stroke-width="5" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="163.36" />
+          </svg>
+          <div>
+            <div class="font-code text-[10px] uppercase tracking-wider text-neutral-500">TOOLKIT PROGRESS</div>
+            <div class="font-editorial text-lg text-ink" id="exploration-label">1 / 6 Modules</div>
+            <div class="flex flex-wrap gap-1 mt-1" id="exploration-badges"></div>
+          </div>
+        </div>
+        <button type="button" onclick="window.openAchievementsModal && window.openAchievementsModal()" class="px-3 py-2 rounded-xl bg-paper border hairline hover:border-ink text-xs font-semibold text-ink shrink-0 inline-flex items-center gap-1.5 transition">
+          <i data-lucide="award" class="w-3.5 h-3.5 text-forest"></i>
+          <span>Badges</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Interactive "What's Inside Your Device?" X-Ray Inspector -->
+    <section class="bg-white rounded-2xl border hairline p-6 sm:p-8 space-y-6 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b hairline pb-4">
+        <div>
+          <div class="font-code text-[10px] uppercase tracking-[0.14em] text-forest font-semibold">INTERACTIVE MATERIAL X-RAY</div>
+          <h2 class="font-editorial text-2xl sm:text-3xl text-ink mt-0.5">What's Actually Inside Everyday Gadgets?</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5" id="xray-tabs">
+          <button type="button" data-xray="smartphone" class="xray-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-obsidian text-limeaccent transition">Smartphone</button>
+          <button type="button" data-xray="laptop" class="xray-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-paper border hairline text-neutral-700 hover:border-ink transition">Laptop</button>
+          <button type="button" data-xray="powerbank" class="xray-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-paper border hairline text-neutral-700 hover:border-ink transition">Power Bank</button>
+          <button type="button" data-xray="tv" class="xray-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-paper border hairline text-neutral-700 hover:border-ink transition">TV / Monitor</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-semibold text-ink" id="xray-title">Smartphone (~200 g typical mass)</span>
+            <span class="font-code text-forest font-semibold" id="xray-co2">Avoids 21 kg CO₂e when formally recycled</span>
+          </div>
+
+          <!-- Animated Stacked Composition Bar -->
+          <div class="w-full h-5 rounded-full overflow-hidden flex border hairline bg-paper" id="xray-bar"></div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="xray-breakdown"></div>
+        </div>
+
+        <div class="lg:col-span-5 p-5 rounded-xl bg-paper border hairline space-y-3">
+          <div class="font-code text-[10px] uppercase tracking-wider text-neutral-500">EXTRACTED ELEMENT PROFILE</div>
+          <div class="grid grid-cols-2 gap-2.5 font-code text-xs" id="xray-metals"></div>
+          <div class="pt-3 border-t hairline flex items-center justify-between gap-2">
+            <span class="text-[11px] text-neutral-600" id="xray-ore-note">Replaces 15.3 kg mined rock</span>
+            <a href="calculator.html" class="text-xs font-semibold text-ink hover:text-forest underline shrink-0">Model Batch →</a>
           </div>
         </div>
       </div>
@@ -198,7 +313,7 @@
 
     <!-- Architectural Bento Grid of Core Tools -->
     <section class="space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b hairline pb-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b hairline pb-4 reveal">
         <div>
           <div class="font-code text-[10px] uppercase tracking-[0.14em] text-neutral-500">SYSTEM ARCHITECTURE</div>
           <h2 class="font-editorial text-2xl sm:text-3xl text-ink mt-0.5">Five Purpose-Built Circular Modules</h2>
@@ -206,7 +321,7 @@
         <span class="font-code text-[11px] text-neutral-500">ZERO-BUILD · 100% CLIENT-SIDE</span>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 stagger-children">
         <a href="lookup.html" class="item-card p-6 flex flex-col justify-between group">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
@@ -218,7 +333,7 @@
             <div>
               <h3 class="font-editorial text-xl text-ink">Smart Item Directory</h3>
               <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 leading-relaxed">
-                Inspect hazards, recoverable minerals (Au, Cu, Co, Li), NIST SP 800-88 data-wipe warnings, and India CPCB / US EPA / EU WEEE compliance.
+                Inspect hazards, recoverable minerals (Au, Cu, Co, Li), interactive NIST SP 800-88 wipe checklists, and side-by-side item comparison.
               </p>
             </div>
           </div>
@@ -239,7 +354,7 @@
             <div>
               <h3 class="font-editorial text-xl text-ink">Urban Mine &amp; Repair Engine</h3>
               <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 leading-relaxed">
-                Quantify Gold, Silver, Copper, Cobalt &amp; Palladium inside idle devices, plus model lifespan-extension carbon savings across 7 repair paths.
+                Quantify Gold, Silver, Copper, Cobalt &amp; Palladium with live metal valuation, interactive element inspector, and 10-year repair charts.
               </p>
             </div>
           </div>
@@ -260,7 +375,7 @@
             <div>
               <h3 class="font-editorial text-xl text-ink">15s Triage &amp; Red Box Protocol</h3>
               <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 leading-relaxed">
-                4-tap diagnostic matrix routing gadgets to donate, repair, or recycle—paired with the emergency containment sheet for swollen lithium batteries.
+                4-tap diagnostic matrix with presets and thermal-runaway risk gauge—paired with a 1-click printable Red Box placard.
               </p>
             </div>
           </div>
@@ -281,7 +396,7 @@
             <div>
               <h3 class="font-editorial text-xl text-ink">Drop-Off Manifest &amp; Hubs</h3>
               <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 leading-relaxed">
-                Assemble a printable dispatch slip with live recovered mineral totals, safety sign-off checklist, and CPCB / EPA / WEEE recyclers.
+                Assemble a printable dispatch slip, match hubs against your exact manifest streams, and verify CPCB / EPA / WEEE recyclers.
               </p>
             </div>
           </div>
@@ -302,7 +417,7 @@
             <div>
               <h3 class="font-editorial text-xl text-ink">Wish-Cycling Myth Quiz</h3>
               <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 leading-relaxed">
-                Test your judgment on real household dilemmas—from greasy pizza boxes and CRT monitors to NIST data wiping and battery fires.
+                Test your judgment on real household dilemmas with streak tracking and an SDG 12 Champion shareable scorecard.
               </p>
             </div>
           </div>
@@ -324,6 +439,48 @@
             <span class="font-code text-[10px] text-neutral-500">SDG 12.2 · 12.4 · 12.5</span>
             <a href="calculator.html" class="font-code text-[11px] font-semibold text-ink underline">Simulate →</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Summary (Manifest-aware) -->
+    <section class="reveal" id="impact-summary-section">
+      <div class="obsidian-grid text-white rounded-2xl p-6 sm:p-8 border border-white/10 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10 mb-5">
+          <div>
+            <div class="font-code text-[10px] uppercase tracking-[0.14em] text-limeaccent">YOUR LIVE IMPACT DASHBOARD</div>
+            <h2 class="font-editorial text-2xl text-white mt-0.5">Household E-Waste Recovery Potential</h2>
+          </div>
+          <button type="button" onclick="AppState.loadSampleJunkDrawer()" class="px-3.5 py-2 rounded-lg border border-white/20 hover:bg-white/10 font-code text-[11px] text-white transition">
+            Load Sample Junk Drawer
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3" id="impact-stats">
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center">
+            <div class="font-code text-[10px] text-neutral-400 uppercase">Items in Manifest</div>
+            <div class="font-code text-2xl font-semibold text-white mt-1" id="impact-items">0</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center">
+            <div class="font-code text-[10px] text-amber-300 uppercase">Recoverable Gold</div>
+            <div class="font-code text-2xl font-semibold text-amber-300 mt-1" id="impact-gold">0.000 g</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center">
+            <div class="font-code text-[10px] text-orange-300 uppercase">Recoverable Copper</div>
+            <div class="font-code text-2xl font-semibold text-orange-300 mt-1" id="impact-copper">0 g</div>
+          </div>
+          <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-center">
+            <div class="font-code text-[10px] text-limeaccent uppercase">CO₂ Avoided</div>
+            <div class="font-code text-2xl font-semibold text-limeaccent mt-1" id="impact-co2">0.0 kg</div>
+          </div>
+        </div>
+
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="calculator.html" class="px-4 py-2.5 rounded-xl bg-limeaccent text-ink text-xs font-semibold hover:opacity-90 transition">Open Full Calculator →</a>
+            <a href="dropoff.html" class="px-4 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white text-xs font-medium transition">View Manifest &amp; Print Slip</a>
+          </div>
+          <span class="font-code text-[11px] text-neutral-400" id="impact-hint">Synced across all 6 ReCircuit modules</span>
         </div>
       </div>
     </section>
@@ -362,7 +519,110 @@
   <script src="js/data.js"></script>
   <script src="js/shared.js"></script>
   <script>
+    const XRAY_PROFILES = {
+      smartphone: {
+        title: 'Smartphone (~200 g typical mass)',
+        co2: 'Avoids 21.0 kg CO₂e via formal recovery',
+        ore: 'Replaces 15.3 kg of mined primary ore',
+        segments: [
+          { label: 'Glass & Screen', pct: 32, color: '#3B82F6' },
+          { label: 'Aluminum / Steel', pct: 26, color: '#64748B' },
+          { label: 'Li-Ion Battery', pct: 22, color: '#D94326' },
+          { label: 'PCB & Precious Metals', pct: 12, color: '#B8F25A' },
+          { label: 'Polymers', pct: 8, color: '#A3A3A3' }
+        ],
+        metals: [
+          { k: 'Gold (Au)', v: '0.034 g' },
+          { k: 'Copper (Cu)', v: '15 g' },
+          { k: 'Cobalt (Co)', v: '6 g' },
+          { k: 'Silver (Ag)', v: '0.28 g' }
+        ]
+      },
+      laptop: {
+        title: 'Laptop Computer (~2.2 kg typical mass)',
+        co2: 'Avoids 102.0 kg CO₂e via formal recovery',
+        ore: 'Replaces 95.0 kg of mined primary ore',
+        segments: [
+          { label: 'Chassis (Al/Mg)', pct: 38, color: '#64748B' },
+          { label: 'Display Panel', pct: 24, color: '#3B82F6' },
+          { label: 'Battery Pack', pct: 18, color: '#D94326' },
+          { label: 'Motherboard & Copper', pct: 14, color: '#B8F25A' },
+          { label: 'Plastics', pct: 6, color: '#A3A3A3' }
+        ],
+        metals: [
+          { k: 'Gold (Au)', v: '0.100 g' },
+          { k: 'Copper (Cu)', v: '300 g' },
+          { k: 'Cobalt (Co)', v: '40 g' },
+          { k: 'Palladium (Pd)', v: '0.050 g' }
+        ]
+      },
+      powerbank: {
+        title: 'Li-Ion Power Bank (~250 g typical mass)',
+        co2: 'Avoids 10.0 kg CO₂e + prevents bin fires',
+        ore: 'Replaces 5.0 kg ore + high thermal-risk cobalt',
+        segments: [
+          { label: '18650 / Pouch Cells', pct: 64, color: '#D94326' },
+          { label: 'Shell (ABS/Al)', pct: 22, color: '#64748B' },
+          { label: 'BMS Circuitry', pct: 10, color: '#B8F25A' },
+          { label: 'Ports & Solder', pct: 4, color: '#3B82F6' }
+        ],
+        metals: [
+          { k: 'Cobalt (Co)', v: '25 g' },
+          { k: 'Copper (Cu)', v: '20 g' },
+          { k: 'Gold (Au)', v: '0.002 g' },
+          { k: 'Fire Risk', v: 'UN3480 Class 9' }
+        ]
+      },
+      tv: {
+        title: 'Flatscreen TV / Monitor (~12.0 kg typical mass)',
+        co2: 'Avoids 425.0 kg CO₂e via formal recovery',
+        ore: 'Replaces 400.0 kg of mined primary ore',
+        segments: [
+          { label: 'LCD/Glass Panel', pct: 40, color: '#3B82F6' },
+          { label: 'Steel Frame & Copper', pct: 32, color: '#64748B' },
+          { label: 'Flame-Retardant ABS', pct: 20, color: '#A3A3A3' },
+          { label: 'Driver PCBs', pct: 8, color: '#B8F25A' }
+        ],
+        metals: [
+          { k: 'Copper (Cu)', v: '1,000 g' },
+          { k: 'Silver (Ag)', v: '6.00 g' },
+          { k: 'Gold (Au)', v: '0.600 g' },
+          { k: 'Palladium (Pd)', v: '0.300 g' }
+        ]
+      }
+    };
+
+    function renderXray(key) {
+      const p = XRAY_PROFILES[key];
+      if (!p) return;
+      document.getElementById('xray-title').textContent = p.title;
+      document.getElementById('xray-co2').textContent = p.co2;
+      document.getElementById('xray-ore-note').textContent = p.ore;
+
+      document.getElementById('xray-bar').innerHTML = p.segments.map(s =>
+        `<div title="${s.label}: ${s.pct}%" style="width:${s.pct}%;background:${s.color};transition:width 0.5s cubic-bezier(0.16,1,0.3,1)" class="h-full"></div>`
+      ).join('');
+
+      document.getElementById('xray-breakdown').innerHTML = p.segments.map(s => `
+        <div class="p-2.5 rounded-lg bg-paper border hairline">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-sm shrink-0" style="background:${s.color}"></span>
+            <span class="font-code text-xs font-semibold text-ink">${s.pct}%</span>
+          </div>
+          <div class="text-[11px] text-neutral-600 mt-0.5 truncate">${s.label}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('xray-metals').innerHTML = p.metals.map(m => `
+        <div class="p-2.5 rounded-lg bg-white border hairline">
+          <div class="text-[10px] text-neutral-500 uppercase">${m.k}</div>
+          <div class="text-sm font-semibold text-ink mt-0.5">${m.v}</div>
+        </div>
+      `).join('');
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
+      // Hero Gap Chart
       const ctx = document.getElementById('heroGapChart');
       if (ctx && window.Chart) {
         new Chart(ctx, {
@@ -370,44 +630,143 @@
           data: {
             labels: ['2022', '2023', '2030 Trend', '2030 Goal'],
             datasets: [
-              {
-                label: 'Generated (Mt)',
-                data: [62, 65, 82, 82],
-                backgroundColor: 'rgba(255,255,255,0.16)',
-                borderRadius: 4
-              },
-              {
-                label: 'Formally Recycled (Mt)',
-                data: [13.8, 15.5, 16.4, 49.2],
-                backgroundColor: '#B8F25A',
-                borderRadius: 4
-              }
+              { label: 'Generated (Mt)', data: [62, 65, 82, 82], backgroundColor: 'rgba(255,255,255,0.16)', borderRadius: 4 },
+              { label: 'Formally Recycled (Mt)', data: [13.8, 15.5, 16.4, 49.2], backgroundColor: '#B8F25A', borderRadius: 4 }
             ]
           },
           options: {
             responsive: true,
             maintainAspectRatio: false,
             plugins: {
-              legend: {
-                display: true,
-                position: 'bottom',
-                labels: { color: '#A3A3A3', boxWidth: 8, font: { family: 'JetBrains Mono', size: 10 } }
-              }
+              legend: { display: true, position: 'bottom', labels: { color: '#A3A3A3', boxWidth: 8, font: { family: 'JetBrains Mono', size: 10 } } }
             },
             scales: {
-              y: {
-                beginAtZero: true,
-                grid: { color: 'rgba(255,255,255,0.06)' },
-                ticks: { color: '#A3A3A3', font: { family: 'JetBrains Mono', size: 10 } }
-              },
-              x: {
-                grid: { display: false },
-                ticks: { color: '#D4D4D4', font: { family: 'JetBrains Mono', size: 10 } }
-              }
+              y: { beginAtZero: true, grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: '#A3A3A3', font: { family: 'JetBrains Mono', size: 10 } } },
+              x: { grid: { display: false }, ticks: { color: '#D4D4D4', font: { family: 'JetBrains Mono', size: 10 } } }
             }
           }
         });
       }
+
+      // Live Hero Search Preview
+      const heroInput = document.getElementById('hero-live-search');
+      const heroPreview = document.getElementById('hero-search-preview');
+      if (heroInput && heroPreview && typeof ITEMS !== 'undefined') {
+        heroInput.addEventListener('input', () => {
+          const q = heroInput.value.trim().toLowerCase();
+          if (q.length < 2) {
+            heroPreview.classList.add('hidden');
+            return;
+          }
+          const matches = ITEMS.filter(it =>
+            it.name.toLowerCase().includes(q) ||
+            it.code.toLowerCase().includes(q) ||
+            (it.aliases || []).some(a => a.toLowerCase().includes(q)) ||
+            (it.criticalMinerals || []).some(m => m.toLowerCase().includes(q)) ||
+            (it.hazard || '').toLowerCase().includes(q)
+          ).slice(0, 4);
+
+          if (!matches.length) {
+            heroPreview.innerHTML = `<div class="p-3.5 text-xs text-neutral-500 flex items-center justify-between"><span>No exact directory match for "${q}".</span><a href="triage.html" class="font-semibold text-ink underline">Run 15s Triage →</a></div>`;
+          } else {
+            heroPreview.innerHTML = matches.map(it => `
+              <div class="flex items-center justify-between gap-3 px-3.5 py-2.5 hover:bg-paper transition">
+                <a href="lookup.html?item=${it.id}" class="flex items-center gap-3 min-w-0 flex-1">
+                  <div class="w-8 h-8 rounded-lg bg-paper border hairline flex items-center justify-center text-ink shrink-0">
+                    <i data-lucide="${it.icon || 'box'}" class="w-4 h-4"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="text-xs font-semibold text-ink truncate">${it.name} <span class="font-code text-[10px] text-neutral-400 ml-1">${it.code}</span></div>
+                    <div class="text-[11px] text-neutral-500 truncate">${it.hazard}</div>
+                  </div>
+                </a>
+                <button type="button" data-hero-add="${it.id}" class="font-code text-[10px] font-semibold px-2.5 py-1.5 rounded-md bg-obsidian text-limeaccent hover:opacity-90 shrink-0">+ MANIFEST</button>
+              </div>
+            `).join('');
+            if (window.lucide) lucide.createIcons({ root: heroPreview });
+          }
+          heroPreview.classList.remove('hidden');
+        });
+
+        heroPreview.addEventListener('click', e => {
+          const btn = e.target.closest('[data-hero-add]');
+          if (btn) {
+            e.preventDefault();
+            AppState.addToManifest(parseInt(btn.dataset.heroAdd, 10));
+          }
+        });
+
+        document.addEventListener('click', e => {
+          if (!heroPreview.contains(e.target) && e.target !== heroInput) {
+            heroPreview.classList.add('hidden');
+          }
+        });
+      }
+
+      // X-Ray Tabs
+      renderXray('smartphone');
+      document.getElementById('xray-tabs').addEventListener('click', e => {
+        const btn = e.target.closest('[data-xray]');
+        if (!btn) return;
+        document.querySelectorAll('.xray-tab').forEach(b => {
+          b.className = 'xray-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-paper border hairline text-neutral-700 hover:border-ink transition';
+        });
+        btn.className = 'xray-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-obsidian text-limeaccent transition';
+        renderXray(btn.dataset.xray);
+      });
+
+      // Exploration Progress
+      function updateExplorationProgress() {
+        const prog = AppState.getExplorationProgress();
+        const ring = document.getElementById('exploration-ring');
+        const label = document.getElementById('exploration-label');
+        const badges = document.getElementById('exploration-badges');
+        if (!ring) return;
+
+        const circumference = 163.36;
+        ring.style.strokeDashoffset = circumference - (prog.visited / prog.total) * circumference;
+        label.textContent = `${prog.visited} / ${prog.total} Modules Visited`;
+
+        const allPages = [
+          { key: 'index', label: 'Home' },
+          { key: 'lookup', label: 'Directory' },
+          { key: 'calculator', label: 'Mine' },
+          { key: 'triage', label: 'Triage' },
+          { key: 'dropoff', label: 'Manifest' },
+          { key: 'quiz', label: 'Quiz' }
+        ];
+        badges.innerHTML = allPages.map(p => {
+          const ok = prog.pages.includes(p.key);
+          return `<span class="font-code text-[9px] px-1.5 py-0.5 rounded ${ok ? 'bg-forest text-limeaccent font-semibold' : 'bg-paper border hairline text-neutral-400'}">${p.label}</span>`;
+        }).join('');
+      }
+      updateExplorationProgress();
+
+      // Impact Dashboard
+      function updateImpactDashboard() {
+        const manifest = AppState.manifest || [];
+        const totalItems = manifest.reduce((a, b) => a + (b.qty || 1), 0);
+        let gold = 0, copper = 0, co2 = 0;
+        if (typeof ITEMS !== 'undefined' && typeof MINERAL_METRICS !== 'undefined') {
+          manifest.forEach(entry => {
+            const item = ITEMS.find(i => i.id === entry.id);
+            const mKey = item && (item.mineralKey || (item.category === 'Consumer Tech' ? 'smartphone' : null));
+            if (mKey && MINERAL_METRICS[mKey]) {
+              const m = MINERAL_METRICS[mKey];
+              const qty = entry.qty || 1;
+              gold += (m.goldG || 0) * qty;
+              copper += (m.copperG || 0) * qty;
+              co2 += (m.avoidedCarbonKg || 0) * qty;
+            }
+          });
+        }
+        document.getElementById('impact-items').textContent = String(totalItems);
+        document.getElementById('impact-gold').textContent = `${gold.toFixed(3)} g`;
+        document.getElementById('impact-copper').textContent = `${Math.round(copper)} g`;
+        document.getElementById('impact-co2').textContent = `${co2.toFixed(1)} kg`;
+      }
+      updateImpactDashboard();
+      window.addEventListener('manifestUpdated', updateImpactDashboard);
     });
   </script>
 </body>

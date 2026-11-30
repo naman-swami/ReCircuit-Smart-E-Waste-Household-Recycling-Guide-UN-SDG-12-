@@ -96,40 +96,99 @@
 
   <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10 w-full space-y-12">
 
-    <div class="border-b hairline pb-6 space-y-1.5">
-      <div class="font-code text-[11px] uppercase tracking-[0.14em] text-neutral-500">SCIENTIFIC IMPACT MODELING · SDG 12.4 &amp; 12.5</div>
-      <h1 class="font-editorial text-3xl sm:text-4xl text-ink">Urban Mine &amp; Right-to-Repair Calculator</h1>
-      <p class="text-sm text-neutral-600 max-w-3xl">
-        Quantify the exact grams of Gold, Silver, Copper, Cobalt, and Palladium locked in your retired electronics, compute avoided virgin ore excavation, and simulate lifespan-extension carbon savings.
-      </p>
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b hairline pb-6 reveal">
+      <div class="space-y-1.5">
+        <div class="font-code text-[11px] uppercase tracking-[0.14em] text-neutral-500">SCIENTIFIC IMPACT MODELING · SDG 12.4 &amp; 12.5</div>
+        <h1 class="font-editorial text-3xl sm:text-4xl text-ink">Urban Mine &amp; Right-to-Repair Calculator</h1>
+        <p class="text-sm text-neutral-600 max-w-3xl">
+          Quantify recoverable Gold, Silver, Copper, Cobalt &amp; Palladium with live market valuation, explore element-level ore displacement, and simulate 10-year repair vs. replace footprints.
+        </p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="currency-toggle-btn" type="button" class="px-3 py-2 rounded-xl bg-white border hairline hover:border-ink font-code text-xs font-semibold text-ink transition">
+          Valuation: INR (₹)
+        </button>
+        <button id="copy-impact-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-obsidian text-limeaccent hover:bg-neutral-800 text-xs font-semibold transition">
+          <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+          <span>Copy Report</span>
+        </button>
+      </div>
     </div>
 
     <!-- PILLAR 1: URBAN MINE SIMULATOR -->
-    <section class="space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+    <section class="space-y-5 reveal">
+      <div class="flex flex-wrap items-end justify-between gap-2">
         <div>
           <span class="font-code text-[10px] uppercase tracking-[0.14em] text-neutral-500">MODULE 01 · METALLURGICAL RECOVERY</span>
           <h2 class="font-editorial text-2xl text-ink mt-0.5">Household Urban Mine Simulator</h2>
         </div>
-        <span class="font-code text-[11px] text-forest font-semibold">100× RICHER THAN VIRGIN ORE</span>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="font-code text-[10px] text-neutral-500 uppercase mr-1">Presets:</span>
+          <button type="button" data-preset="drawer" class="px-2.5 py-1 rounded-md bg-white border hairline hover:border-ink font-code text-[10px] text-ink transition">Junk Drawer</button>
+          <button type="button" data-preset="family" class="px-2.5 py-1 rounded-md bg-white border hairline hover:border-ink font-code text-[10px] text-ink transition">Family Cleanout</button>
+          <button type="button" data-preset="office" class="px-2.5 py-1 rounded-md bg-white border hairline hover:border-ink font-code text-[10px] text-ink transition">Home Office</button>
+        </div>
       </div>
 
       <div class="grid lg:grid-cols-12 gap-6 items-start">
-        <!-- Device Selector -->
-        <div class="lg:col-span-7 bg-white rounded-2xl p-6 border hairline space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="font-semibold text-ink text-sm">Select Retired Devices in Your Household</h3>
-            <button id="reset-inventory-btn" type="button" class="font-code text-[11px] text-neutral-500 hover:text-ink underline">Reset Counts</button>
+        <!-- Device Selector + Interactive Element Inspector -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="bg-white rounded-2xl p-6 border hairline space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold text-ink text-sm">Select Retired Devices in Your Household</h3>
+              <button id="reset-inventory-btn" type="button" class="font-code text-[11px] text-neutral-500 hover:text-ink underline">Reset Counts</button>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-2.5" id="inventory-list"></div>
+
+            <div class="pt-4 border-t hairline flex flex-wrap items-center justify-between gap-3">
+              <span class="text-xs text-neutral-500">Push this batch directly into your printable manifest:</span>
+              <button id="add-calculated-to-manifest-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian text-limeaccent hover:bg-neutral-800 transition text-xs font-semibold">
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+                <span>Add Batch to Manifest</span>
+              </button>
+            </div>
           </div>
 
-          <div class="grid sm:grid-cols-2 gap-2.5" id="inventory-list"></div>
+          <!-- Interactive Periodic Element Inspector -->
+          <div class="bg-white rounded-2xl p-6 border hairline space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="font-code text-[10px] uppercase tracking-wider text-forest font-semibold">INTERACTIVE ELEMENT MATRIX</div>
+                <h3 class="font-editorial text-lg text-ink">Click an Element to Inspect Urban Ore Grade</h3>
+              </div>
+              <span class="font-code text-[10px] text-neutral-400">5 RECOVERABLE METALS</span>
+            </div>
 
-          <div class="pt-4 border-t hairline flex flex-wrap items-center justify-between gap-3">
-            <span class="text-xs text-neutral-500">Push this batch directly into your printable manifest:</span>
-            <button id="add-calculated-to-manifest-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian text-limeaccent hover:bg-neutral-800 transition text-xs font-semibold">
-              <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-              <span>Add Batch to Manifest</span>
-            </button>
+            <div class="grid grid-cols-5 gap-2" id="element-tiles">
+              <button type="button" data-el="Au" class="el-tile p-3 rounded-xl border-2 border-ink bg-paper text-left transition">
+                <div class="font-code text-[10px] text-neutral-500">79</div>
+                <div class="font-editorial text-xl text-ink font-bold">Au</div>
+                <div class="text-[10px] text-neutral-600 truncate">Gold</div>
+              </button>
+              <button type="button" data-el="Ag" class="el-tile p-3 rounded-xl border hairline bg-paper text-left hover:border-ink transition">
+                <div class="font-code text-[10px] text-neutral-500">47</div>
+                <div class="font-editorial text-xl text-ink font-bold">Ag</div>
+                <div class="text-[10px] text-neutral-600 truncate">Silver</div>
+              </button>
+              <button type="button" data-el="Cu" class="el-tile p-3 rounded-xl border hairline bg-paper text-left hover:border-ink transition">
+                <div class="font-code text-[10px] text-neutral-500">29</div>
+                <div class="font-editorial text-xl text-ink font-bold">Cu</div>
+                <div class="text-[10px] text-neutral-600 truncate">Copper</div>
+              </button>
+              <button type="button" data-el="Co" class="el-tile p-3 rounded-xl border hairline bg-paper text-left hover:border-ink transition">
+                <div class="font-code text-[10px] text-neutral-500">27</div>
+                <div class="font-editorial text-xl text-ink font-bold">Co</div>
+                <div class="text-[10px] text-neutral-600 truncate">Cobalt</div>
+              </button>
+              <button type="button" data-el="Pd" class="el-tile p-3 rounded-xl border hairline bg-paper text-left hover:border-ink transition">
+                <div class="font-code text-[10px] text-neutral-500">46</div>
+                <div class="font-editorial text-xl text-ink font-bold">Pd</div>
+                <div class="text-[10px] text-neutral-600 truncate">Palladium</div>
+              </button>
+            </div>
+
+            <div id="element-detail-box" class="p-4 rounded-xl bg-paper border hairline text-xs space-y-1.5"></div>
           </div>
         </div>
 
@@ -163,8 +222,8 @@
                 <div class="font-code text-lg font-semibold text-white mt-1" id="yield-palladium">0.000 g</div>
               </div>
               <div class="p-3 rounded-xl bg-white/5 border border-white/10">
-                <div class="font-code text-[10px] uppercase text-limeaccent">Ore Grade</div>
-                <div class="font-code text-lg font-semibold text-limeaccent mt-1">100×</div>
+                <div class="font-code text-[10px] uppercase text-limeaccent">Est. Value</div>
+                <div class="font-code text-lg font-semibold text-limeaccent mt-1" id="yield-value">₹0</div>
               </div>
             </div>
 
@@ -176,6 +235,10 @@
               <div class="flex items-center justify-between">
                 <span class="text-neutral-300">Net Carbon Displaced</span>
                 <span class="font-code font-semibold text-limeaccent text-sm" id="yield-carbon">0.0 kg CO₂e</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-neutral-300">Smartphones Equivalent</span>
+                <span class="font-code font-semibold text-neutral-200 text-xs" id="yield-equiv">~0 km driving avoided</span>
               </div>
             </div>
           </div>
@@ -193,7 +256,7 @@
     </section>
 
     <!-- PILLAR 2: RIGHT-TO-REPAIR LIFESPAN SIMULATOR -->
-    <section class="space-y-5 pt-4 border-t hairline">
+    <section class="space-y-5 pt-4 border-t hairline reveal">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <span class="font-code text-[10px] uppercase tracking-[0.14em] text-neutral-500">MODULE 02 · SDG 12.5 PREVENTION</span>
@@ -235,10 +298,15 @@
             </div>
           </div>
 
-          <div class="p-4 rounded-xl bg-paper border hairline space-y-1">
-            <div class="font-code text-[10px] uppercase tracking-wider text-neutral-500">Lifecycle Carbon Equation</div>
-            <div class="font-code text-xs sm:text-sm font-semibold text-ink">ΔC_repair = E_mfg × (1 − L_base / L_ext) − E_repair</div>
-            <p class="text-[11px] text-neutral-500 pt-1">Amortizes embodied manufacturing carbon (E_mfg) across extended years of active service.</p>
+          <!-- 10-Year Cumulative Carbon Trajectory Chart -->
+          <div class="p-4 rounded-xl bg-paper border hairline space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-code text-[10px] uppercase tracking-wider text-neutral-500">10-Year Cumulative Manufacturing Carbon (kg CO₂e)</span>
+              <span class="font-code text-[10px] text-forest font-semibold">LOWER IS BETTER</span>
+            </div>
+            <div class="relative h-44 w-full">
+              <canvas id="repairCurveChart"></canvas>
+            </div>
           </div>
         </div>
 
@@ -260,6 +328,12 @@
               <div class="font-editorial text-xl text-forest mt-1" id="repair-multiplier">3.4× Better</div>
               <p class="text-[11px] text-neutral-500 mt-1">Repairing saves vastly more carbon than shredding early.</p>
             </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-paper border hairline space-y-1">
+            <div class="font-code text-[10px] uppercase tracking-wider text-neutral-500">Lifecycle Carbon Equation</div>
+            <div class="font-code text-xs font-semibold text-ink">ΔC_repair = E_mfg × (1 − L_base / L_ext) − E_repair</div>
+            <p class="text-[11px] text-neutral-500 pt-1">Amortizes embodied manufacturing carbon (E_mfg) across extended years of active service.</p>
           </div>
         </div>
       </div>
@@ -295,7 +369,45 @@
       { key: 'cable', name: 'Charger / USB Cable', icon: 'cable', itemId: 30 }
     ];
 
+    const ELEMENT_INFO = {
+      Au: { name: 'Gold (Au)', usdPerG: 85, oreFact: 'PCBs hold ~300 ppm gold vs ~3 ppm in primary ore (100× concentration), avoiding cyanide heap leaching.' },
+      Ag: { name: 'Silver (Ag)', usdPerG: 1.0, oreFact: 'Used in high-conductivity solder pads and membrane switches across phones, TVs, and laptops.' },
+      Cu: { name: 'Copper (Cu)', usdPerG: 0.0095, oreFact: 'Recycling copper requires 85% less energy than primary smelting and prevents massive open-pit tailings.' },
+      Co: { name: 'Cobalt (Co)', usdPerG: 0.028, oreFact: 'Essential Li-ion cathode metal; urban recovery reduces dependence on high-risk primary cobalt mining.' },
+      Pd: { name: 'Palladium (Pd)', usdPerG: 35, oreFact: 'Found in multilayer ceramic capacitors (MLCCs); secondary recovery saves ~95% energy over platinum-group ore mining.' }
+    };
+
+    let currency = AppState.region === 'IN' ? 'INR' : 'USD';
+    let selectedElement = 'Au';
     let chartInstance = null;
+    let repairChartInstance = null;
+    let lastTotals = { gold: 0, silver: 0, copper: 0, cobalt: 0, palladium: 0, ore: 0, avoided: 0, count: 0, valueUsd: 0 };
+
+    function formatMoney(usd) {
+      if (currency === 'INR') return `₹${Math.round(usd * 84).toLocaleString('en-IN')}`;
+      return `$${usd.toFixed(2)}`;
+    }
+
+    function renderElementDetail() {
+      const info = ELEMENT_INFO[selectedElement];
+      const massMap = {
+        Au: `${lastTotals.gold.toFixed(3)} g`,
+        Ag: `${lastTotals.silver.toFixed(2)} g`,
+        Cu: `${Math.round(lastTotals.copper)} g`,
+        Co: `${Math.round(lastTotals.cobalt)} g`,
+        Pd: `${lastTotals.palladium.toFixed(3)} g`
+      };
+      const rawMap = { Au: lastTotals.gold, Ag: lastTotals.silver, Cu: lastTotals.copper, Co: lastTotals.cobalt, Pd: lastTotals.palladium };
+      const valUsd = (rawMap[selectedElement] || 0) * info.usdPerG;
+
+      document.getElementById('element-detail-box').innerHTML = `
+        <div class="flex items-center justify-between">
+          <span class="font-semibold text-ink">${info.name} — Batch Yield: <span class="font-code text-forest">${massMap[selectedElement]}</span></span>
+          <span class="font-code font-semibold text-ink">~${formatMoney(valUsd)}</span>
+        </div>
+        <p class="text-neutral-600 leading-relaxed">${info.oreFact}</p>
+      `;
+    }
 
     function renderInventoryList() {
       const list = document.getElementById('inventory-list');
@@ -336,14 +448,21 @@
         }
       });
 
+      const valueUsd = gold * 85 + silver * 1.0 + copper * 0.0095 + cobalt * 0.028 + palladium * 35;
+      lastTotals = { gold, silver, copper, cobalt, palladium, ore, avoided, count, valueUsd };
+
       document.getElementById('total-devices-count').textContent = `${count} DEVICE${count === 1 ? '' : 'S'}`;
       document.getElementById('yield-gold').textContent = `${gold.toFixed(3)} g`;
       document.getElementById('yield-silver').textContent = `${silver.toFixed(2)} g`;
       document.getElementById('yield-copper').textContent = `${Math.round(copper)} g`;
       document.getElementById('yield-cobalt').textContent = `${Math.round(cobalt)} g`;
       document.getElementById('yield-palladium').textContent = `${palladium.toFixed(3)} g`;
+      document.getElementById('yield-value').textContent = formatMoney(valueUsd);
       document.getElementById('yield-ore').textContent = ore >= 1000 ? `${(ore / 1000).toFixed(2)} tonnes` : `${ore.toFixed(1)} kg`;
       document.getElementById('yield-carbon').textContent = `${avoided.toFixed(1)} kg CO₂e`;
+      document.getElementById('yield-equiv').textContent = `~${Math.round(avoided * 4.1).toLocaleString()} km car driving avoided`;
+
+      renderElementDetail();
 
       const ctx = document.getElementById('emissionsChart');
       if (ctx && window.Chart) {
@@ -356,18 +475,14 @@
             type: 'bar',
             data: {
               labels: ['Virgin Extraction', 'Certified Recycling'],
-              datasets: [{
-                data,
-                backgroundColor: ['#D94326', '#121513'],
-                borderRadius: 6
-              }]
+              datasets: [{ data, backgroundColor: ['#D94326', '#164E3B'], borderRadius: 6 }]
             },
             options: {
               responsive: true,
               maintainAspectRatio: false,
               plugins: { legend: { display: false } },
               scales: {
-                y: { beginAtZero: true, grid: { color: '#EAE7DF' } },
+                y: { beginAtZero: true, grid: { color: 'rgba(128,128,128,0.12)' } },
                 x: { grid: { display: false }, ticks: { font: { family: 'JetBrains Mono', size: 11 } } }
               }
             }
@@ -396,12 +511,97 @@
       document.getElementById('repair-multiplier').textContent = `${(netSaved / earlyRecycle).toFixed(1)}× More`;
       document.getElementById('repair-saved-money').textContent = model.moneySaved;
       document.getElementById('repair-money-note').textContent = model.moneyNote;
+
+      // 10-year cumulative emissions trajectory
+      const years = [0, 2, 4, 6, 8, 10];
+      const replaceEarly = years.map(y => Math.ceil((y + 0.1) / base) * model.mfgEmissionsKg);
+      const repairExtend = years.map(y => {
+        const cycles = Math.ceil((y + 0.1) / ext);
+        return cycles * model.mfgEmissionsKg + Math.max(0, cycles) * model.repairEmissionsKg;
+      });
+
+      const rCtx = document.getElementById('repairCurveChart');
+      if (rCtx && window.Chart) {
+        if (repairChartInstance) {
+          repairChartInstance.data.datasets[0].data = replaceEarly;
+          repairChartInstance.data.datasets[1].data = repairExtend;
+          repairChartInstance.update();
+        } else {
+          repairChartInstance = new Chart(rCtx, {
+            type: 'line',
+            data: {
+              labels: years.map(y => `Yr ${y}`),
+              datasets: [
+                { label: 'Replace Early', data: replaceEarly, borderColor: '#D94326', backgroundColor: 'rgba(217,67,38,0.1)', tension: 0.2, fill: true },
+                { label: 'Repair & Extend', data: repairExtend, borderColor: '#164E3B', backgroundColor: 'rgba(22,78,59,0.12)', tension: 0.2, fill: true }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { family: 'JetBrains Mono', size: 10 } } } },
+              scales: {
+                y: { beginAtZero: true, grid: { color: 'rgba(128,128,128,0.12)' } },
+                x: { grid: { display: false }, ticks: { font: { family: 'JetBrains Mono', size: 10 } } }
+              }
+            }
+          });
+        }
+      }
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('currency-toggle-btn').textContent = currency === 'INR' ? 'Valuation: INR (₹)' : 'Valuation: USD ($)';
+
       renderInventoryList();
       computeUrbanMining();
       computeRepair();
+
+      document.getElementById('currency-toggle-btn').addEventListener('click', () => {
+        currency = currency === 'INR' ? 'USD' : 'INR';
+        document.getElementById('currency-toggle-btn').textContent = currency === 'INR' ? 'Valuation: INR (₹)' : 'Valuation: USD ($)';
+        computeUrbanMining();
+      });
+
+      document.getElementById('copy-impact-btn').addEventListener('click', () => {
+        const text = [
+          'ReCircuit Urban Mine Report (UN SDG 12)',
+          `Devices Modeled: ${lastTotals.count}`,
+          `Gold (Au): ${lastTotals.gold.toFixed(3)} g | Silver (Ag): ${lastTotals.silver.toFixed(2)} g`,
+          `Copper (Cu): ${Math.round(lastTotals.copper)} g | Cobalt (Co): ${Math.round(lastTotals.cobalt)} g | Palladium: ${lastTotals.palladium.toFixed(3)} g`,
+          `Estimated Recovered Metal Value: ${formatMoney(lastTotals.valueUsd)}`,
+          `Virgin Ore Avoided: ${lastTotals.ore.toFixed(1)} kg | Net CO₂ Displaced: ${lastTotals.avoided.toFixed(1)} kg CO₂e`
+        ].join('\n');
+        navigator.clipboard?.writeText(text).then(() => AppState.showToast('Urban Mine report copied to clipboard', 2400, 'success'));
+      });
+
+      document.querySelectorAll('[data-preset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const p = btn.dataset.preset;
+          Object.keys(inventory).forEach(k => { inventory[k] = 0; });
+          if (p === 'drawer') {
+            Object.assign(inventory, { smartphone: 2, laptop: 1, powerbank: 1, cable: 3 });
+          } else if (p === 'family') {
+            Object.assign(inventory, { smartphone: 4, laptop: 2, tablet: 2, tv: 1, smartwatch: 2, powerbank: 3, cable: 6 });
+          } else if (p === 'office') {
+            Object.assign(inventory, { laptop: 3, tv: 2, smartphone: 2, cable: 8, powerbank: 2 });
+          }
+          renderInventoryList();
+          computeUrbanMining();
+          AppState.showToast(`Loaded "${btn.textContent}" batch preset`);
+        });
+      });
+
+      document.getElementById('element-tiles').addEventListener('click', e => {
+        const btn = e.target.closest('[data-el]');
+        if (!btn) return;
+        selectedElement = btn.dataset.el;
+        document.querySelectorAll('.el-tile').forEach(b => {
+          b.className = 'el-tile p-3 rounded-xl border hairline bg-paper text-left hover:border-ink transition';
+        });
+        btn.className = 'el-tile p-3 rounded-xl border-2 border-ink bg-paper text-left transition';
+        renderElementDetail();
+      });
 
       document.getElementById('inventory-list').addEventListener('click', e => {
         const btn = e.target.closest('[data-inv]');
