@@ -69,6 +69,9 @@ ReCircuit is architected into 6 modular, dedicated pages:
 6. **Wish-Cycling Myth-Buster Quiz (`quiz.html`)**:
    - 6 scenario-based questions dispelling common recycling mistakes (vapes in blue bins, greasy pizza boxes, broken CRTs, quick format data risks).
    - Generates UN SDG 12 Eco-Champion badges.
+7. **ReCircuit Android App & Verified APK (`android.html`)**:
+   - Direct signed APK download (`downloads/ReCircuit-v3.0.0.apk`, 1.35 MB) for Android 8.0+ (API 26–35).
+   - In-browser Web Crypto **SHA-256 Integrity Verifier** (100% client-side, zero upload), Cryptographic Build Passport, full `AndroidManifest.xml` Permission Audit, Google Play Protect guidance, and 4-step install guide.
 
 ---
 

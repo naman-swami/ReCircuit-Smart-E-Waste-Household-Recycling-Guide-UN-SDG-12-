@@ -59,12 +59,12 @@
         <a href="triage.html" class="nav-link">Triage &amp; Red Box</a>
         <a href="dropoff.html" class="nav-link">Manifest &amp; Hubs</a>
         <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="android.html" class="nav-link">Android APK</a>
       </nav>
 
       <div class="flex items-center gap-2">
         <button type="button" data-open-cmd class="hidden sm:inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white border hairline hover:border-ink text-xs text-neutral-500 transition">
           <i data-lucide="search" class="w-3.5 h-3.5"></i>
-          <span class="hidden xl:inline">Quick Jump</span>
           <kbd class="font-code text-[10px] px-1 rounded bg-paper border hairline text-neutral-600">⌘K</kbd>
         </button>
 
@@ -96,6 +96,7 @@
       <a href="triage.html" class="nav-link w-full py-2">15s Triage &amp; Red Box Emergency</a>
       <a href="dropoff.html" class="nav-link w-full py-2">Drop-Off Manifest &amp; 12 Hubs</a>
       <a href="quiz.html" class="nav-link w-full py-2">Wish-Cycling Myth Quiz</a>
+      <a href="android.html" class="nav-link w-full py-2">Android App (Verified APK)</a>
     </div>
   </header>
 
@@ -481,6 +482,31 @@
             <a href="dropoff.html" class="px-4 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white text-xs font-medium transition">View Manifest &amp; Print Slip</a>
           </div>
           <span class="font-code text-[11px] text-neutral-400" id="impact-hint">Synced across all 6 ReCircuit modules</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Android App & Cryptographic APK Verification -->
+    <section class="reveal">
+      <div class="bg-white rounded-2xl border hairline p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 font-code text-[10px] uppercase tracking-[0.14em] text-forest font-semibold">
+            <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
+            <span>NATIVE ANDROID APP · v3.0.0 · 1.35 MB SIGNED APK</span>
+          </div>
+          <h2 class="font-editorial text-2xl sm:text-3xl text-ink">Take ReCircuit Offline in Your Pocket</h2>
+          <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+            Includes all 36 item protocols, NIST SP 800-88 wipe checklists, Urban Mine calculator, UN3480 Red Box thermal emergency guide, GPS-sorted hubs, and Voice Copilot. Verify the APK's SHA-256 checksum directly in your browser before installing.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="android.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-obsidian text-limeaccent text-xs font-semibold hover:opacity-90 transition">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Download &amp; Verify APK</span>
+          </a>
+          <a href="android.html#verify-apk" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border hairline bg-paper hover:border-ink text-ink text-xs font-medium transition">
+            <span>Check SHA-256</span>
+          </a>
         </div>
       </div>
     </section>

@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReCircuit for Android — Verified APK &amp; Build Passport · UN SDG 12</title>
+<meta name="description" content="Download and cryptographically verify the ReCircuit Android APK (v3.0.0). In-browser SHA-256 verification, full AndroidManifest permission transparency, Google Play Protect guidance and a 4-step safe install guide. No trackers, no account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#F4F3EF',
+          ink: '#111210',
+          obsidian: '#121513',
+          line: '#DDDAD2',
+          limeaccent: '#B8F25A',
+          forest: '#164E3B',
+          vermilion: '#D94326'
+        },
+        fontFamily: {
+          display: ['Fraunces', 'serif'],
+          sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+        }
+      }
+    }
+  };
+</script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  :root{--paper:#F4F3EF;--ink:#111210;--obsidian:#121513;--line:#DDDAD2;--lime:#B8F25A;--forest:#164E3B;--vermilion:#D94326}
+  html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+  body{background-color:var(--paper);color:var(--ink)}
+  ::selection{background:var(--lime);color:var(--ink)}
+  .wrap{width:100%;max-width:72rem;margin-left:auto;margin-right:auto;padding-left:1.25rem;padding-right:1.25rem}
+  @media(min-width:640px){.wrap{padding-left:2rem;padding-right:2rem}}
+  .hairline{border-color:var(--line)!important}
+  .glass-header{background:rgba(244,243,239,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  @media print{.no-print{display:none!important}}
+  .obsidian-grid{background-color:var(--obsidian);background-image:linear-gradient(rgba(184,242,90,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(184,242,90,.05) 1px,transparent 1px);background-size:26px 26px}
+  .nav-link{color:rgba(17,18,16,.55);transition:color .15s ease}
+  .nav-link:hover{color:var(--ink)}
+  .nav-link.active{color:var(--ink);box-shadow:inset 0 -2px 0 var(--lime)}
+  .m-link{display:block;padding:.625rem .25rem .625rem .75rem;color:rgba(17,18,16,.6);border-bottom:1px solid var(--line);transition:color .15s ease}
+  .m-link:hover{color:var(--ink)}
+  .m-link.active{color:var(--ink);font-weight:600;box-shadow:inset 3px 0 0 var(--lime)}
+  .region-btn{padding:.3rem .6rem;color:rgba(17,18,16,.5);transition:color .15s ease,background .15s ease}
+  .region-btn:hover{color:var(--ink)}
+  .region-btn+.region-btn{border-left:1px solid var(--line)}
+  .region-btn.active{background:var(--ink);color:var(--lime)}
+  kbd{font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1;border:1px solid var(--line);background:rgba(17,18,16,.04);padding:2px 5px}
+  .drag-active{border-color:var(--lime)!important;background:rgba(184,242,90,.09)!important}
+  .cli-tab{padding:.8rem .85rem;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:rgba(255,255,255,.45);transition:color .15s ease}
+  .cli-tab:hover{color:#fff}
+  .cli-tab.active{color:var(--lime);box-shadow:inset 0 -2px 0 var(--lime)}
+  .pal-item{color:rgba(17,18,16,.75)}
+  .pal-item.active{background:var(--ink);color:var(--paper)}
+  @keyframes toast-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .toast{animation:toast-in .28s cubic-bezier(.2,.8,.3,1) both}
+  @keyframes fade-up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .fade-up{animation:fade-up .35s ease both}
+  @keyframes stamp-in{0%{opacity:0;transform:rotate(-8deg) scale(1.9)}55%{opacity:1;transform:rotate(-8deg) scale(.94)}100%{opacity:1;transform:rotate(-8deg) scale(1)}}
+  .stamp{animation:stamp-in .5s cubic-bezier(.2,.8,.3,1) both}
+  @keyframes shake{20%,60%{transform:translateX(-3px)}40%,80%{transform:translateX(3px)}}
+  .shake{animation:shake .4s both}
+  [data-theme="dark"] .text-ink\/70,
+  [data-theme="dark"] .text-ink\/65,
+  [data-theme="dark"] .text-ink\/60,
+  [data-theme="dark"] .text-ink\/55 { color: rgba(238, 237, 232, 0.78) !important; }
+  [data-theme="dark"] .text-ink\/50,
+  [data-theme="dark"] .text-ink\/45,
+  [data-theme="dark"] .text-ink\/40,
+  [data-theme="dark"] .text-ink\/35 { color: rgba(238, 237, 232, 0.52) !important; }
+  [data-theme="dark"] .bg-line { background-color: var(--line) !important; }
+  [data-theme="dark"] .divide-line > :not([hidden]) ~ :not([hidden]) { border-color: var(--line) !important; }
+  [data-theme="dark"] .border-ink\/25,
+  [data-theme="dark"] .border-ink\/30 { border-color: var(--line) !important; }
+  [data-theme="dark"] .shadow-\[8px_8px_0_\#DDDAD2\] { box-shadow: 8px 8px 0 #1F2421 !important; }
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-limeaccent selection:text-ink">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-40 glass-header border-b hairline no-print">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+      <div class="w-9 h-9 rounded-lg bg-obsidian text-limeaccent flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+        <i data-lucide="orbit" class="w-4 h-4"></i>
+      </div>
+      <div class="shrink-0 flex items-center gap-2">
+        <span class="font-bold text-ink tracking-tight text-base">ReCircuit</span>
+        <span class="font-code text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-obsidian text-limeaccent whitespace-nowrap">SDG 12</span>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-1">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="lookup.html" class="nav-link">Directory <span class="font-code text-[10px] opacity-55">36</span></a>
+      <a href="calculator.html" class="nav-link">Urban Mine</a>
+      <a href="triage.html" class="nav-link">Triage &amp; Red Box</a>
+      <a href="dropoff.html" class="nav-link">Manifest &amp; Hubs</a>
+      <a href="quiz.html" class="nav-link">Quiz</a>
+      <a href="android.html" class="nav-link active" aria-current="page">Android APK</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <button type="button" data-open-cmd class="hidden sm:inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white border hairline hover:border-ink text-xs text-neutral-500 transition">
+        <i data-lucide="search" class="w-3.5 h-3.5"></i>
+        <kbd class="font-code text-[10px] px-1 rounded bg-paper border hairline text-neutral-600">⌘K</kbd>
+      </button>
+
+      <div class="hidden md:flex items-center border hairline rounded-lg bg-white px-2 py-1.5 gap-1.5">
+        <i data-lucide="globe" class="w-3.5 h-3.5 text-neutral-400"></i>
+        <select id="region-selector" class="bg-transparent font-code text-[11px] text-ink font-medium focus:outline-none cursor-pointer">
+          <option value="IN">IN · CPCB 2022</option>
+          <option value="US">US · EPA RCRA</option>
+          <option value="EU">EU · WEEE</option>
+        </select>
+      </div>
+
+      <a href="dropoff.html" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-obsidian text-paper hover:bg-neutral-800 transition text-xs font-medium">
+        <i data-lucide="layers" class="w-3.5 h-3.5 text-limeaccent"></i>
+        <span class="hidden sm:inline">Manifest</span>
+        <span class="manifest-counter font-code min-w-[18px] h-[18px] px-1 rounded bg-limeaccent text-ink text-[10px] font-bold items-center justify-center" style="display:none">0</span>
+      </a>
+
+      <button id="mobile-menu-btn" type="button" class="lg:hidden p-1.5 rounded-lg border hairline bg-white text-ink" aria-label="Toggle Menu">
+        <i data-lucide="menu" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="lg:hidden hidden border-t hairline bg-paper px-4 py-3 space-y-1">
+    <a href="index.html" class="nav-link w-full py-2">Home</a>
+    <a href="lookup.html" class="nav-link w-full py-2">Smart Directory (36 Items)</a>
+    <a href="calculator.html" class="nav-link w-full py-2">Urban Mine &amp; Repair Calculator</a>
+    <a href="triage.html" class="nav-link w-full py-2">15s Triage &amp; Red Box Emergency</a>
+    <a href="dropoff.html" class="nav-link w-full py-2">Drop-Off Manifest &amp; 12 Hubs</a>
+    <a href="quiz.html" class="nav-link w-full py-2">Wish-Cycling Myth Quiz</a>
+    <a href="android.html" class="nav-link active w-full py-2" aria-current="page">Android App (Verified APK)</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 00 · HERO + BUILD PASSPORT ============ -->
+<section class="border-b hairline">
+  <div class="bg-ink py-2 overflow-hidden">
+    <p class="wrap font-mono text-[10px] tracking-[0.28em] text-center text-paper/70">DIRECT SIGNED DISTRIBUTION · APK v3.0.0 · VERIFY EVERY BYTE BEFORE YOU INSTALL</p>
+  </div>
+
+  <div class="wrap pt-12 pb-16 sm:pt-16 sm:pb-24 grid lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+
+    <!-- Left: editorial -->
+    <div class="lg:col-span-7">
+      <p class="font-mono text-[11px] tracking-[0.3em] text-vermilion">ANDROID · NATIVE · JETPACK COMPOSE</p>
+      <h1 class="mt-4 font-display font-semibold tracking-tight leading-[1.05] text-4xl sm:text-5xl xl:text-[3.5rem]">
+        ReCircuit for Android —<br class="hidden sm:block">
+        <em class="font-medium italic text-forest">Pocket Urban Mine &amp; Battery Safety</em>
+      </h1>
+      <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-xl">
+        The whole ReCircuit toolkit as one native app — no account, no trackers, no signal required. Seven offline Jetpack Compose screens turn the drawer of dead electronics into a mapped, measured, manifest-ready urban mine.
+      </p>
+
+      <div class="mt-10">
+        <p class="font-mono text-[10px] tracking-[0.25em] text-ink/45 border-b hairline pb-2">SCREEN INDEX · 7 NATIVE COMPOSE SURFACES · ALL OFFLINE</p>
+        <ol class="text-sm">
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">01</span>
+            <span class="font-semibold shrink-0">Home Telemetry</span>
+            <span class="text-ink/55 hidden md:inline">— impact counters: items triaged, materials recovered, CO₂e avoided</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">02</span>
+            <span class="font-semibold shrink-0">Device Directory</span>
+            <span class="text-ink/55 hidden md:inline">— 36 item guides with NIST SP 800-88 data-destruction checklists</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">03</span>
+            <span class="font-semibold shrink-0">Urban Mine Calculator</span>
+            <span class="text-ink/55 hidden md:inline">— recoverable material value of any device stack</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">04</span>
+            <span class="font-semibold shrink-0">15-Second Triage</span>
+            <span class="text-ink/55 hidden md:inline">— decision tree + UN3480 lithium red-box safety mode</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">05</span>
+            <span class="font-semibold shrink-0">Drop-Off Manifest</span>
+            <span class="text-ink/55 hidden md:inline">— packing list + 12 GPS-located collection hubs</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">06</span>
+            <span class="font-semibold shrink-0">Quiz</span>
+            <span class="text-ink/55 hidden md:inline">— SDG 12 literacy check with per-target scoring</span>
+          </li>
+          <li class="flex items-baseline gap-4 py-2.5 border-b hairline">
+            <span class="font-mono text-[11px] text-ink/35 w-7 shrink-0">07</span>
+            <span class="font-semibold shrink-0">AI &amp; Voice Copilot</span>
+            <span class="text-ink/55 hidden md:inline">— on-device assistant, tap-to-speak, works in airplane mode</span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="mt-9 flex flex-col sm:flex-row gap-3">
+        <a href="downloads/ReCircuit-v3.0.0.apk" download="ReCircuit-v3.0.0.apk" class="inline-flex items-center justify-center gap-2.5 bg-ink text-paper px-6 py-3.5 text-sm font-semibold hover:bg-forest transition-colors">
+          <i data-lucide="download" class="w-4 h-4"></i>
+          Download Verified APK
+          <span class="font-mono text-xs text-limeaccent">(1.35 MB)</span>
+        </a>
+        <a href="#verify-apk" class="inline-flex items-center justify-center gap-2.5 border border-ink/30 px-6 py-3.5 text-sm font-semibold hover:border-ink hover:bg-ink hover:text-paper transition-colors">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          Verify SHA-256 first
+        </a>
+      </div>
+      <p class="mt-4 font-mono text-[10px] tracking-[0.22em] text-ink/45">NO ACCOUNT · NO TRACKERS · WORKS IN AIRPLANE MODE</p>
+    </div>
+
+    <!-- Right: obsidian passport -->
+    <aside id="passport" class="lg:col-span-5 scroll-mt-24" aria-label="Cryptographic build passport">
+      <div class="obsidian-grid relative text-paper border border-ink/25 p-6 sm:p-8 shadow-[8px_8px_0_#DDDAD2]">
+        <div id="genuine-stamp" class="hidden stamp absolute top-5 right-5 sm:top-7 sm:right-7 flex items-center gap-2 border-[3px] border-limeaccent text-limeaccent px-3 py-1.5 font-mono text-xs font-bold tracking-[0.2em] rotate-[-8deg] pointer-events-none select-none">
+          <i data-lucide="badge-check" class="w-4 h-4"></i>GENUINE
+        </div>
+
+        <p class="font-mono text-[10px] tracking-[0.28em] text-white/40">RECIRCUIT · ANDROID DISTRIBUTION · SIGNED RELEASE</p>
+        <div class="mt-3 flex items-center justify-between gap-4 border-b border-white/10 pb-4">
+          <h2 class="font-mono text-sm font-bold tracking-[0.14em] text-limeaccent">CRYPTOGRAPHIC BUILD PASSPORT</h2>
+          <i data-lucide="fingerprint" class="w-5 h-5 text-white/40 shrink-0"></i>
+        </div>
+
+        <dl class="mt-1 text-sm">
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">PACKAGE ID</dt>
+            <dd class="font-mono text-xs text-right">com.recircuit.app</dd>
+          </div>
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">VERSION</dt>
+            <dd class="font-mono text-xs text-right">v3.0.0 (Build 3)</dd>
+          </div>
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">ANDROID RANGE</dt>
+            <dd class="font-mono text-xs text-right">8.0 (API 26) → 15 (API 35)</dd>
+          </div>
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">SIGNING</dt>
+            <dd class="font-mono text-xs text-right">APK v2 / v3 · CN=ReCircuit SDG 12</dd>
+          </div>
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">CERT SHA-256</dt>
+            <dd class="font-mono text-[10px] text-right text-white/80 break-all max-w-[14rem]">8e94e4b64c3ecc821893177ec1cad72fa04a3f6c5be31b56d7079e465ee8b3ad</dd>
+          </div>
+          <div class="flex justify-between gap-6 py-3 border-b border-white/10">
+            <dt class="font-mono text-[10px] tracking-[0.2em] text-white/40 pt-0.5">FILE SIZE</dt>
+            <dd class="font-mono text-xs text-right">1.35 MB</dd>
+          </div>
+        </dl>
+
+        <div class="mt-5">
+          <p class="font-mono text-[10px] tracking-[0.2em] text-white/40">SHA-256 · PRIMARY VERIFICATION KEY</p>
+          <div id="official-sha256" class="mt-2 bg-black/40 border border-white/10 p-3.5 font-mono text-[11px] leading-relaxed break-all text-limeaccent">76cc5dc917ee9b1721dd121fb6009a46d0001c60d04d47ac664d97ae9ea0a054</div>
+          <button type="button" id="copy-sha256" class="mt-2.5 w-full flex items-center justify-center gap-2 border border-limeaccent/40 text-limeaccent px-3 py-2.5 font-mono text-[11px] tracking-[0.15em] hover:bg-limeaccent hover:text-obsidian transition-colors">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>COPY SHA-256
+          </button>
+        </div>
+
+        <a href="#verify-apk" class="mt-5 flex items-center gap-2 font-mono text-[10px] tracking-[0.2em] text-white/40 hover:text-limeaccent transition-colors">
+          <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>VERIFY IN-BROWSER BELOW — NO UPLOAD, NO NETWORK CALLS
+        </a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 01 · IN-BROWSER SHA-256 VERIFIER ============ -->
+<section id="verify-apk" class="border-b hairline scroll-mt-24">
+  <div class="wrap py-16 sm:py-24">
+    <div class="flex items-center gap-3">
+      <span class="font-mono text-[11px] tracking-[0.25em] text-vermilion">01 · INTEGRITY CHECK</span>
+      <span class="flex-1 h-px bg-line"></span>
+    </div>
+
+    <div class="mt-6 grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      <div class="lg:col-span-7">
+        <h2 class="font-display font-semibold tracking-tight text-3xl sm:text-4xl leading-tight">Verify the APK without uploading it</h2>
+        <p class="mt-4 text-ink/65 leading-relaxed max-w-xl">
+          Drop the file you downloaded onto the panel below. Your browser's native Web Crypto engine computes its SHA-256 right there in the tab — the file is read into local memory and never transmitted anywhere. If the digest matches the passport above, your copy is bit-for-bit the signed release.
+        </p>
+
+        <div id="dropzone" class="mt-8 border-2 border-dashed border-ink/25 bg-paper p-8 sm:p-12 text-center cursor-pointer transition-colors hover:border-ink/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink" tabindex="0" role="button" aria-label="Drop or choose the APK file to verify">
+          <i data-lucide="file-search" class="w-8 h-8 mx-auto text-ink/40"></i>
+          <p class="mt-4 font-semibold">Drop <span class="font-mono text-sm">ReCircuit-v3.0.0.apk</span> here</p>
+          <p class="text-sm text-ink/55 mt-1">or <span class="underline decoration-limeaccent decoration-2 underline-offset-4">browse your files</span></p>
+          <p class="mt-5 font-mono text-[10px] tracking-[0.25em] text-ink/40">100% LOCAL · WEB CRYPTO API · ZERO UPLOAD</p>
+          <input type="file" id="apk-input" accept=".apk,application/vnd.android.package-archive" class="hidden">
+        </div>
+
+        <div id="verify-result" class="hidden mt-5 border hairline bg-paper" role="status" aria-live="polite"></div>
+      </div>
+
+      <aside class="lg:col-span-5 lg:border-l hairline lg:pl-10">
+        <h3 class="font-mono text-[11px] tracking-[0.25em] text-ink/45">HOW TO READ THIS</h3>
+        <div class="mt-3 text-sm">
+          <div class="py-4 border-b hairline flex gap-4">
+            <span class="w-8 h-8 shrink-0 grid place-items-center border hairline bg-paper"><i data-lucide="binary" class="w-4 h-4 text-ink/60"></i></span>
+            <p class="text-ink/70 leading-relaxed"><strong class="text-ink">A one-way fingerprint.</strong> SHA-256 condenses the file's exact bytes. Flip a single bit anywhere and the digest changes completely — a match cannot be faked.</p>
+          </div>
+          <div class="py-4 border-b hairline flex gap-4">
+            <span class="w-8 h-8 shrink-0 grid place-items-center border hairline bg-paper"><i data-lucide="wifi-off" class="w-4 h-4 text-ink/60"></i></span>
+            <p class="text-ink/70 leading-relaxed"><strong class="text-ink">Nothing leaves your machine.</strong> This page makes zero network requests while hashing. Don't trust that? Open DevTools → Network before you drop the file and watch it stay empty.</p>
+          </div>
+          <div class="py-4 flex gap-4">
+            <span class="w-8 h-8 shrink-0 grid place-items-center border hairline bg-paper"><i data-lucide="key-round" class="w-4 h-4 text-ink/60"></i></span>
+            <p class="text-ink/70 leading-relaxed"><strong class="text-ink">A match means identity.</strong> The file you hold is identical to the build that left our signing step — same bytes, same v2/v3 signature, no middleman, no silent re-packaging.</p>
+          </div>
+        </div>
+        <div class="mt-2 border-l-2 border-forest pl-4 text-sm text-ink/65 leading-relaxed">
+          No file yet? The passport hash above is the canonical reference for <span class="font-mono text-xs">ReCircuit-v3.0.0.apk</span> — any copy whose digest differs from it is not this app.
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 · TRUST & SAFETY + PERMISSION AUDIT ============ -->
+<section id="trust" class="border-b hairline scroll-mt-24">
+  <div class="wrap py-16 sm:py-24">
+    <div class="flex items-center gap-3">
+      <span class="font-mono text-[11px] tracking-[0.25em] text-vermilion">02 · TRUST &amp; SAFETY</span>
+      <span class="flex-1 h-px bg-line"></span>
+    </div>
+    <h2 class="mt-6 font-display font-semibold tracking-tight text-3xl sm:text-4xl leading-tight max-w-3xl">Why Android says “unknown app” — and why that's the OS doing its job</h2>
+
+    <div class="mt-10 grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      <div class="lg:col-span-7">
+        <h3 class="font-display font-medium text-2xl">The warning is a door, not an alarm.</h3>
+        <p class="mt-4 text-ink/70 leading-relaxed">
+          Any <span class="font-mono text-sm">.apk</span> that doesn't arrive through Google Play triggers Android's standard <em>“Install unknown apps”</em> prompt — whether it's a bank's beta, a developer's debug build, or ReCircuit. It's a blanket OS safeguard applied to every direct download. It is <strong>not a virus alert</strong>, and it doesn't mean anything was detected. It means exactly what it says: this app didn't come from a store, so Android is asking <em>you</em> to vouch for it.
+        </p>
+        <p class="mt-4 text-ink/70 leading-relaxed">
+          ReCircuit is distributed directly — there is no store listing — so you'll see the prompt. That's the moment this entire page exists for: you can vouch for the file with math instead of blind trust, by checking its SHA-256 above and letting Play Protect scan it during install.
+        </p>
+        <blockquote class="mt-7 border-l-2 border-forest pl-5 font-display italic text-xl text-forest leading-snug">
+          “An unknown app is just an app Android hasn't met yet. You're the one introducing them — so ask for credentials.”
+        </blockquote>
+      </div>
+
+      <div class="lg:col-span-5 space-y-6">
+        <div class="border hairline bg-paper p-5 sm:p-6">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="scan-search" class="w-5 h-5 text-forest"></i>
+            <h4 class="font-mono text-[11px] tracking-[0.22em] text-forest">GOOGLE PLAY PROTECT</h4>
+          </div>
+          <p class="mt-3 text-sm text-ink/70 leading-relaxed">
+            Even outside the Play store, Play Protect can scan the package before it lands. At the install prompt, tap <strong>“Scan app”</strong> — Google checks the APK against its malware corpus and tells you what it found. You can re-scan any installed app at any time from <span class="font-mono text-xs">Settings → Google → Play Protect</span>.
+          </p>
+        </div>
+        <div class="border hairline bg-paper p-5 sm:p-6">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="package-open" class="w-5 h-5 text-forest"></i>
+            <h4 class="font-mono text-[11px] tracking-[0.22em] text-forest">WHY NOT A STORE LISTING?</h4>
+          </div>
+          <p class="mt-3 text-sm text-ink/70 leading-relaxed">
+            Direct distribution means you hold the exact signed binary — and can prove it, byte for byte, against the passport above. Nothing stands between our build step and your device except a hash you verify yourself. No silent updates, no wrapped re-packaging, no “just trust the listing”.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Permission audit -->
+    <div id="permissions" class="mt-16 sm:mt-20 scroll-mt-24">
+      <div class="flex items-center gap-3">
+        <span class="font-mono text-[11px] tracking-[0.25em] text-vermilion">02·B · PERMISSION AUDIT</span>
+        <span class="flex-1 h-px bg-line"></span>
+      </div>
+      <h3 class="mt-6 font-display font-semibold text-2xl sm:text-3xl tracking-tight">Permission transparency — the whole manifest, decoded</h3>
+      <p class="mt-3 text-ink/65 max-w-2xl leading-relaxed">
+        Everything ReCircuit's <span class="font-mono text-sm">AndroidManifest.xml</span> declares, what each entry is for, and — just as important — the long list of things it never asks for. Six declared permissions, all optional at runtime; deny every single one and the app still works.
+      </p>
+
+      <div class="mt-8 border hairline bg-paper overflow-x-auto">
+        <table class="w-full min-w-[680px] text-left text-sm">
+          <thead class="bg-ink text-paper">
+            <tr class="font-mono text-[10px] tracking-[0.18em]">
+              <th class="px-4 sm:px-5 py-3 font-medium">PERMISSION</th>
+              <th class="px-4 sm:px-5 py-3 font-medium">PURPOSE</th>
+              <th class="px-4 sm:px-5 py-3 font-medium">RUNTIME BEHAVIOUR</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line">
+            <tr class="bg-forest/10">
+              <td colspan="3" class="px-4 sm:px-5 py-2.5 font-mono text-[10px] tracking-[0.2em] font-bold text-forest">DECLARED · 6 PERMISSIONS · EVERY ONE OPTIONAL AT RUNTIME</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>INTERNET</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Optional local LAN / USB bridge for side-loading the on-device AI model.</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">Never required — the app is fully functional with zero connectivity.</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>ACCESS_NETWORK_STATE</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Checks whether a link exists before attempting the optional bridge.</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">A read-only check; no data is sent anywhere.</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>RECORD_AUDIO</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Optional tap-to-speak input for the Voice Copilot.</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">Mic opens only while you hold the button; the system mic indicator is always visible.</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>ACCESS_COARSE_LOCATION</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Optional “sort hubs by distance” in Drop-Off (12 GPS hubs).</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">Asked once, only when you tap the sort button; deny and hubs stay alphabetical.</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>ACCESS_FINE_LOCATION</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Same feature, finer distance ranking.</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">Shares the one optional flow above — never requested on launch.</td>
+            </tr>
+            <tr>
+              <td class="px-4 sm:px-5 py-3.5 font-mono text-xs whitespace-nowrap"><span class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest shrink-0"></i>POST_NOTIFICATIONS</span></td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/70">Optional drop-off reminder for your manifest.</td>
+              <td class="px-4 sm:px-5 py-3.5 text-ink/60">Deny and reminders simply stay inside the app.</td>
+            </tr>
+            <tr class="bg-vermilion/10">
+              <td colspan="3" class="px-4 sm:px-5 py-2.5 font-mono text-[10px] tracking-[0.2em] font-bold text-vermilion">NEVER REQUESTED · ZERO · NOTHING HIDING IN THE MANIFEST</td>
+            </tr>
+            <tr>
+              <td colspan="3" class="px-4 sm:px-5 py-5">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4">
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Contacts<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>SMS &amp; call logs<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Camera<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Background location<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Storage / photos read<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Accessibility &amp; device admin<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Hidden background services<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                  <span class="flex items-start gap-2 text-ink/70 text-sm"><i data-lucide="x" class="w-3.5 h-3.5 text-vermilion shrink-0 mt-1"></i><span>Ad &amp; analytics trackers<span class="block font-mono text-[9px] tracking-[0.2em] text-ink/35 mt-0.5">NOT DECLARED</span></span></span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-sm text-ink/55 max-w-3xl leading-relaxed">
+        Don't take our word for it — the manifest is inside the binary. Run <code class="font-mono text-xs bg-ink/5 border hairline px-1.5 py-0.5">aapt2 dump permissions ReCircuit-v3.0.0.apk</code> or open the APK in any inspector app and compare. Every runtime permission is requested only at the moment you tap the feature that needs it.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 · 4-STEP INSTALL GUIDE ============ -->
+<section id="install" class="border-b hairline scroll-mt-24">
+  <div class="wrap py-16 sm:py-24">
+    <div class="flex items-center gap-3">
+      <span class="font-mono text-[11px] tracking-[0.25em] text-vermilion">03 · INSTALLATION</span>
+      <span class="flex-1 h-px bg-line"></span>
+    </div>
+    <h2 class="mt-6 font-display font-semibold tracking-tight text-3xl sm:text-4xl leading-tight">From download to home screen in about a minute</h2>
+    <p class="mt-3 text-ink/65 max-w-2xl">Four steps, one toggle you can undo immediately, and zero sign-ups.</p>
+
+    <ol class="mt-10">
+      <li class="grid sm:grid-cols-[7rem_1fr] gap-4 sm:gap-8 py-8 border-t hairline">
+        <span class="font-display font-semibold text-5xl sm:text-6xl leading-none text-forest">01</span>
+        <div>
+          <h3 class="text-lg font-semibold">Download — and verify if you want certainty</h3>
+          <p class="mt-2 text-ink/65 leading-relaxed max-w-2xl">Grab <span class="font-mono text-sm">ReCircuit-v3.0.0.apk</span> with the button at the top of this page. For cryptographic proof, drop it into the verifier above first — a matching SHA-256 means your copy is bit-for-bit the signed release.</p>
+          <p class="mt-3 font-mono text-[10px] tracking-[0.22em] text-ink/40">OPTIONAL VERIFY · ~10 SECONDS</p>
+        </div>
+      </li>
+      <li class="grid sm:grid-cols-[7rem_1fr] gap-4 sm:gap-8 py-8 border-t hairline">
+        <span class="font-display font-semibold text-5xl sm:text-6xl leading-none text-forest">02</span>
+        <div>
+          <h3 class="text-lg font-semibold">Allow this one install</h3>
+          <p class="mt-2 text-ink/65 leading-relaxed max-w-2xl">When Android shows the “For your security…” prompt, allow your browser (or Files app) to install from this source: <span class="font-mono text-sm">Settings → Apps → Special access → Install unknown apps</span> → allow for Chrome. It's a per-app toggle, not a system-wide switch — flip it straight back off once you're done.</p>
+          <p class="mt-3 font-mono text-[10px] tracking-[0.22em] text-ink/40">PER-APP TOGGLE · REVERSIBLE IN ONE TAP</p>
+        </div>
+      </li>
+      <li class="grid sm:grid-cols-[7rem_1fr] gap-4 sm:gap-8 py-8 border-t hairline">
+        <span class="font-display font-semibold text-5xl sm:text-6xl leading-none text-forest">03</span>
+        <div>
+          <h3 class="text-lg font-semibold">Let Play Protect scan, then install</h3>
+          <p class="mt-2 text-ink/65 leading-relaxed max-w-2xl">At the prompt, tap <strong>“Scan app”</strong> so Google Play Protect checks the file against its malware corpus. When the scan comes back clean, tap <strong>Install</strong>.</p>
+          <p class="mt-3 font-mono text-[10px] tracking-[0.22em] text-ink/40">PLAY PROTECT SCAN → INSTALL</p>
+        </div>
+      </li>
+      <li class="grid sm:grid-cols-[7rem_1fr] gap-4 sm:gap-8 py-8 border-t border-b hairline">
+        <span class="font-display font-semibold text-5xl sm:text-6xl leading-none text-forest">04</span>
+        <div>
+          <h3 class="text-lg font-semibold">Launch — nothing to sign up for</h3>
+          <p class="mt-2 text-ink/65 leading-relaxed max-w-2xl">ReCircuit opens straight into Home Telemetry. Everything works offline: no login, no account, no onboarding wall — and no permission prompts until you tap a feature that optionally uses one.</p>
+          <p class="mt-3 font-mono text-[10px] tracking-[0.22em] text-ink/40">100% OFFLINE · ZERO LOGIN</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 04 · CLI VERIFICATION ============ -->
+<section id="cli" class="border-b hairline scroll-mt-24">
+  <div class="wrap py-16 sm:py-24">
+    <div class="flex items-center gap-3">
+      <span class="font-mono text-[11px] tracking-[0.25em] text-vermilion">04 · FOR THE THOROUGH</span>
+      <span class="flex-1 h-px bg-line"></span>
+    </div>
+    <h2 class="mt-6 font-display font-semibold tracking-tight text-3xl sm:text-4xl leading-tight">Command-line verification</h2>
+    <p class="mt-3 text-ink/65 max-w-2xl">The same SHA-256, three platform-native ways — plus the Android SDK's own signature verifier. Compare every output against the passport hash at the top of this page.</p>
+
+    <div class="mt-8 max-w-3xl">
+      <div class="bg-obsidian border border-ink/25">
+        <div class="flex items-center justify-between border-b border-white/10 pl-2 pr-4 sm:pl-3">
+          <div class="flex" role="tablist" aria-label="Platform">
+            <button type="button" class="cli-tab active" data-cli="linux" role="tab" aria-selected="true">LINUX</button>
+            <button type="button" class="cli-tab" data-cli="macos" role="tab" aria-selected="false">MACOS</button>
+            <button type="button" class="cli-tab" data-cli="windows" role="tab" aria-selected="false">POWERSHELL</button>
+            <button type="button" class="cli-tab" data-cli="apksigner" role="tab" aria-selected="false">APKSIGNER</button>
+          </div>
+          <button type="button" id="cli-copy" class="flex items-center gap-1.5 py-3 font-mono text-[10px] tracking-[0.15em] text-white/50 hover:text-limeaccent transition-colors">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>COPY
+          </button>
+        </div>
+        <div class="p-4 sm:p-5 overflow-x-auto">
+          <div class="cli-panel" data-cli="linux">
+            <pre class="font-mono text-[13px] leading-relaxed text-paper/90"><code><span class="text-white/35"># GNU coreutils — preinstalled on virtually every Linux distro</span>
+<span class="text-limeaccent">$</span> sha256sum ReCircuit-v3.0.0.apk
+<span class="text-white/35"># output must equal the passport SHA-256, character for character</span></code></pre>
+          </div>
+          <div class="cli-panel hidden" data-cli="macos">
+            <pre class="font-mono text-[13px] leading-relaxed text-paper/90"><code><span class="text-white/35"># macOS — shasum ships with the system</span>
+<span class="text-limeaccent">$</span> shasum -a 256 ReCircuit-v3.0.0.apk</code></pre>
+          </div>
+          <div class="cli-panel hidden" data-cli="windows">
+            <pre class="font-mono text-[13px] leading-relaxed text-paper/90"><code><span class="text-white/35"># Windows PowerShell 5.1+ / 7</span>
+<span class="text-limeaccent">PS&gt;</span> Get-FileHash .\ReCircuit-v3.0.0.apk -Algorithm SHA256</code></pre>
+          </div>
+          <div class="cli-panel hidden" data-cli="apksigner">
+            <pre class="font-mono text-[13px] leading-relaxed text-paper/90"><code><span class="text-white/35"># Android SDK build-tools — verifies the v2/v3 signature block itself</span>
+<span class="text-limeaccent">$</span> apksigner verify --print-certs ReCircuit-v3.0.0.apk
+<span class="text-white/35"># bonus — dump every declared permission straight from the binary:</span>
+<span class="text-limeaccent">$</span> aapt2 dump permissions ReCircuit-v3.0.0.apk</code></pre>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 text-sm text-ink/55 leading-relaxed">
+        The first three commands print the file's SHA-256 — it must equal the passport digest exactly. <span class="font-mono text-xs">apksigner</span> goes further and cryptographically verifies the APK's v2/v3 signature block, proving the package is signed with the release key and hasn't been tampered with since.
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap py-14 sm:py-16 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-5">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 bg-ink text-limeaccent grid place-items-center"><i data-lucide="recycle" class="w-4 h-4"></i></span>
+        <span class="font-display font-semibold text-xl leading-none tracking-tight">ReCircuit</span>
+        <span class="font-mono text-[10px] tracking-[0.18em] border hairline px-1.5 py-0.5 text-ink/60">SDG&nbsp;12</span>
+      </a>
+      <p class="mt-4 text-ink/65 leading-relaxed max-w-sm">A citizen toolkit for UN Sustainable Development Goal 12 — Responsible Consumption &amp; Production. Built so every dead gadget finds its way back into the loop.</p>
+      <p class="mt-4 font-mono text-[10px] tracking-[0.22em] text-ink/45">NO ACCOUNTS · NO TRACKERS · NO DATA LEAVES YOUR DEVICE</p>
+    </div>
+    <nav class="lg:col-span-2" aria-label="Site">
+      <h4 class="font-mono text-[10px] tracking-[0.25em] text-ink/40">EXPLORE</h4>
+      <ul class="mt-3 text-sm">
+        <li><a href="index.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Home</a></li>
+        <li><a href="lookup.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Lookup</a></li>
+        <li><a href="calculator.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Calculator</a></li>
+        <li><a href="triage.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Triage</a></li>
+        <li><a href="dropoff.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Drop-Off</a></li>
+        <li><a href="quiz.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Quiz</a></li>
+        <li><a href="android.html" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Android</a></li>
+      </ul>
+    </nav>
+    <nav class="lg:col-span-2" aria-label="This page">
+      <h4 class="font-mono text-[10px] tracking-[0.25em] text-ink/40">ON THIS PAGE</h4>
+      <ul class="mt-3 text-sm">
+        <li><a href="#passport" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Build Passport</a></li>
+        <li><a href="#verify-apk" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Verify APK</a></li>
+        <li><a href="#permissions" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Permission Audit</a></li>
+        <li><a href="#install" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">Install Guide</a></li>
+        <li><a href="#cli" class="block py-1.5 text-ink/65 hover:text-ink transition-colors">CLI Verification</a></li>
+      </ul>
+    </nav>
+    <div class="lg:col-span-3">
+      <h4 class="font-mono text-[10px] tracking-[0.25em] text-ink/40">SDG 12</h4>
+      <p class="mt-3 text-sm text-ink/60 leading-relaxed">Targets 12.4 &amp; 12.5 — environmentally sound management of chemicals and all wastes, and substantially reducing waste generation through prevention, reduction, recycling and reuse.</p>
+      <a href="index.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-ink transition-colors">Back to the toolkit <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+  </div>
+  <div class="border-t hairline">
+    <div class="wrap py-5 flex flex-col sm:flex-row gap-2 sm:items-center justify-between font-mono text-[10px] tracking-[0.18em] text-ink/40">
+      <span>© <span id="year">2025</span> RECIRCUIT · BUILT FOR A WORLD WITHOUT E-WASTE</span>
+      <span>ANDROID BUILD v3.0.0 (3) · API 26–35 · JETPACK COMPOSE</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ TOASTS ============ -->
+<div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+<script src="js/data.js"></script>
+<script src="js/shared.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  function refreshIcons() { if (window.lucide && window.lucide.createIcons) { try { window.lucide.createIcons(); } catch (e) {} } }
+
+  /* ---------- toasts ---------- */
+  var toastContainer = $('#toast-container');
+  function toast(msg, type) {
+    type = type || 'info';
+    var icons = { info: 'info', success: 'check', error: 'x' };
+    var skins = { info: 'bg-ink text-paper', success: 'bg-forest text-limeaccent', error: 'bg-vermilion text-paper' };
+    var el = document.createElement('div');
+    el.className = 'toast pointer-events-auto flex items-start gap-2.5 px-4 py-3 text-sm max-w-xs shadow-lg cursor-pointer ' + skins[type];
+    el.innerHTML = '<i data-lucide="' + icons[type] + '" class="w-4 h-4 mt-0.5 shrink-0"></i><span>' + msg + '</span>';
+    toastContainer.appendChild(el);
+    refreshIcons();
+    var kill = function () { el.style.transition = 'opacity .25s'; el.style.opacity = '0'; setTimeout(function () { el.remove(); }, 260); };
+    el.addEventListener('click', kill);
+    setTimeout(kill, 3800);
+  }
+
+  /* ---------- clipboard (with fallback) ---------- */
+  function copyText(t) {
+    return new Promise(function (resolve) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(function () { resolve(true); }).catch(function () { resolve(fallbackCopy(t)); });
+      } else { resolve(fallbackCopy(t)); }
+    });
+  }
+  function fallbackCopy(t) {
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove(); return ok;
+  }
+
+  /* ---------- helpers ---------- */
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var toHex = function (buf) { return Array.prototype.map.call(new Uint8Array(buf), function (b) { return b.toString(16).padStart(2, '0'); }).join(''); };
+  var normHash = function (s) { return (s || '').toLowerCase().replace(/[^a-f0-9]/g, ''); };
+  var fmtSize = function (b) { return b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : b >= 1024 ? (b / 1024).toFixed(1) + ' KB' : b + ' B'; };
+  function officialHashRaw() { var el = $('#official-sha256'); return el ? el.textContent.trim() : ''; }
+  function officialIsPlaceholder() { return normHash(officialHashRaw()).length !== 64; }
+
+  /* ---------- copy official SHA-256 ---------- */
+  $('#copy-sha256').addEventListener('click', function () {
+    var t = officialHashRaw();
+    copyText(t).then(function (ok) {
+      if (!ok) { toast('Copy failed — select the hash manually.', 'error'); return; }
+      toast(officialIsPlaceholder()
+        ? 'Copied — note this is the pre-release placeholder; the real digest is stamped here at launch.'
+        : 'Official SHA-256 copied to clipboard.', 'success');
+    });
+  });
+
+  /* ---------- in-browser SHA-256 verifier ---------- */
+  var dz = $('#dropzone'), fin = $('#apk-input'), res = $('#verify-result');
+
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    dz.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); dz.classList.add('drag-active'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    dz.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); dz.classList.remove('drag-active'); });
+  });
+  dz.addEventListener('drop', function (e) {
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f) handleFile(f);
+  });
+  dz.addEventListener('click', function () { fin.click(); });
+  dz.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fin.click(); }
+  });
+  fin.addEventListener('change', function () {
+    var f = fin.files && fin.files[0];
+    if (f) handleFile(f);
+    fin.value = '';
+  });
+
+  function showStamp() {
+    var s = $('#genuine-stamp'); if (!s) return;
+    s.classList.remove('hidden'); s.classList.remove('stamp');
+    void s.offsetWidth; s.classList.add('stamp');
+  }
+  function hideStamp() { var s = $('#genuine-stamp'); if (s) s.classList.add('hidden'); }
+
+  function resetVerifier() {
+    res.classList.add('hidden'); res.innerHTML = '';
+    fin.value = ''; hideStamp();
+  }
+
+  function handleFile(file) {
+    res.classList.remove('hidden');
+    res.innerHTML =
+      '<div class="flex items-center gap-3 px-4 sm:px-5 py-4 border-b hairline">' +
+      '<i data-lucide="loader" class="w-4 h-4 animate-spin text-ink/50"></i>' +
+      '<span id="verify-loading-label" class="font-mono text-xs text-ink/60"></span></div>';
+    var loadLbl = $('#verify-loading-label');
+    if (loadLbl) loadLbl.textContent = 'READING ' + String(file.name).toUpperCase() + ' · COMPUTING SHA-256 LOCALLY…';
+    refreshIcons();
+
+    var webCrypto = window.crypto && window.crypto.subtle && window.crypto.subtle.digest;
+    if (!webCrypto) { renderError({ code: 'nowebcrypto' }); return; }
+
+    file.arrayBuffer().then(function (buf) {
+      var t0 = performance.now();
+      return window.crypto.subtle.digest('SHA-256', buf).then(function (d) {
+        renderResult(file, toHex(d), Math.max(1, Math.round(performance.now() - t0)));
+      });
+    }).catch(function (err) { renderError(err); });
+  }
+
+  function renderResult(file, hash, ms) {
+    var offRaw = officialHashRaw();
+    var offN = normHash(offRaw);
+    var pending = offN.length !== 64;
+    var match = !pending && offN === hash;
+    var isApk = /\.apk$/i.test(file.name);
+
+    var banner;
+    if (match) {
+      banner =
+        '<div class="fade-up bg-limeaccent text-ink flex items-start gap-3 p-4 sm:p-5">' +
+        '<i data-lucide="shield-check" class="w-5 h-5 mt-0.5 shrink-0"></i><div>' +
+        '<p class="font-mono text-xs font-bold tracking-[0.14em]">VERIFIED MATCH — GENUINE UNMODIFIED APK</p>' +
+        '<p class="mt-1 text-sm opacity-75 leading-relaxed">Bit-for-bit identical to the signed v3.0.0 release build. This exact file is safe to install.</p>' +
+        '<a href="#install" class="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold underline underline-offset-4">Continue to the install guide <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>' +
+        '</div></div>';
+    } else if (pending) {
+      banner =
+        '<div class="fade-up bg-obsidian text-paper flex items-start gap-3 p-4 sm:p-5">' +
+        '<i data-lucide="clock" class="w-5 h-5 mt-0.5 shrink-0 text-limeaccent"></i><div>' +
+        '<p class="font-mono text-xs font-bold tracking-[0.14em] text-limeaccent">OFFICIAL HASH PENDING PUBLICATION</p>' +
+        '<p class="mt-1 text-sm text-white/60 leading-relaxed">This page still carries the pre-release placeholder — the final release digest is stamped into the passport at launch. Until then, treat any circulating copy with caution and rely on the official release announcement.</p>' +
+        '</div></div>';
+    } else {
+      banner =
+        '<div class="fade-up bg-vermilion text-paper flex items-start gap-3 p-4 sm:p-5">' +
+        '<i data-lucide="shield-alert" class="w-5 h-5 mt-0.5 shrink-0"></i><div>' +
+        '<p class="font-mono text-xs font-bold tracking-[0.14em]">HASH MISMATCH — DO NOT INSTALL THIS FILE</p>' +
+        '<p class="mt-1 text-sm opacity-85 leading-relaxed">This is not the official build. Delete it and re-download only from this page, then verify again.</p>' +
+        '</div></div>';
+    }
+
+    res.innerHTML =
+      '<div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 px-4 sm:px-5 py-3 border-b hairline">' +
+      '<span class="flex items-center gap-2 text-sm font-semibold"><i data-lucide="file-check" class="w-4 h-4 text-forest shrink-0"></i><span id="verify-file-name"></span></span>' +
+      '<span class="font-mono text-xs text-ink/50">' + fmtSize(file.size) + ' · hashed locally in ' + ms + ' ms</span>' +
+      (isApk ? '' : '<span class="font-mono text-[10px] tracking-[0.18em] text-vermilion">NOT AN .APK — HASHED ANYWAY</span>') +
+      '<button type="button" id="verify-clear" class="ml-auto font-mono text-[11px] tracking-[0.12em] text-ink/45 hover:text-vermilion underline underline-offset-4">CLEAR</button>' +
+      '</div>' +
+      '<div class="grid md:grid-cols-2 md:divide-x divide-line">' +
+      '<div class="p-4 sm:p-5 border-b md:border-b-0 hairline">' +
+      '<div class="flex items-center justify-between">' +
+      '<p class="font-mono text-[10px] tracking-[0.2em] text-ink/45">COMPUTED IN YOUR BROWSER</p>' +
+      '<button type="button" id="copy-computed" class="flex items-center gap-1.5 font-mono text-[10px] tracking-[0.15em] text-ink/50 hover:text-ink transition-colors"><i data-lucide="copy" class="w-3.5 h-3.5"></i>COPY</button>' +
+      '</div>' +
+      '<p class="mt-2 font-mono text-xs leading-relaxed break-all ' + (match ? 'text-forest font-bold' : 'text-ink') + '">' + hash + '</p>' +
+      '</div>' +
+      '<div class="p-4 sm:p-5">' +
+      '<p class="font-mono text-[10px] tracking-[0.2em] text-ink/45">EXPECTED · BUILD PASSPORT</p>' +
+      '<p class="mt-2 font-mono text-xs leading-relaxed break-all ' + (match ? 'text-forest font-bold' : 'text-ink/60') + '">' + esc(offRaw) + '</p>' +
+      '</div>' +
+      '</div>' + banner;
+    var nameEl = $('#verify-file-name');
+    if (nameEl) nameEl.textContent = String(file.name);
+
+    $('#verify-clear').addEventListener('click', resetVerifier);
+    $('#copy-computed').addEventListener('click', function () {
+      copyText(hash).then(function (ok) {
+        toast(ok ? 'Computed SHA-256 copied to clipboard.' : 'Copy failed — select the hash manually.', ok ? 'success' : 'error');
+      });
+    });
+    refreshIcons();
+
+    if (match) { showStamp(); } else { hideStamp(); }
+    if (!match && !pending) {
+      res.classList.add('shake');
+      setTimeout(function () { res.classList.remove('shake'); }, 500);
+    }
+  }
+
+  function renderError(err) {
+    var noweb = err && err.code === 'nowebcrypto';
+    res.innerHTML =
+      '<div class="bg-vermilion text-paper flex items-start gap-3 p-4 sm:p-5">' +
+      '<i data-lucide="shield-alert" class="w-5 h-5 mt-0.5 shrink-0"></i><div>' +
+      '<p class="font-mono text-xs font-bold tracking-[0.14em]">VERIFICATION ENGINE UNAVAILABLE</p>' +
+      '<p class="mt-1 text-sm opacity-85 leading-relaxed">' + (noweb
+        ? 'This browser blocked the Web Crypto API — it requires a secure context. Open this page over https:// or localhost and try again.'
+        : 'The file could not be read. Close other dialogs and try again.') + '</p>' +
+      '</div></div>';
+    refreshIcons();
+  }
+
+  /* ---------- CLI tabs ---------- */
+  var CLI_CMDS = {
+    linux: 'sha256sum ReCircuit-v3.0.0.apk',
+    macos: 'shasum -a 256 ReCircuit-v3.0.0.apk',
+    windows: 'Get-FileHash .\\ReCircuit-v3.0.0.apk -Algorithm SHA256',
+    apksigner: 'apksigner verify --print-certs ReCircuit-v3.0.0.apk'
+  };
+  var cliActive = 'linux';
+  $$('.cli-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      cliActive = btn.dataset.cli;
+      $$('.cli-tab').forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      $$('.cli-panel').forEach(function (p) { p.classList.toggle('hidden', p.dataset.cli !== cliActive); });
+    });
+  });
+  $('#cli-copy').addEventListener('click', function () {
+    copyText(CLI_CMDS[cliActive]).then(function (ok) {
+      toast(ok ? 'Command copied — paste it next to your downloaded APK.' : 'Copy failed — select the command manually.', ok ? 'success' : 'error');
+    });
+  });
+
+  /* ---------- footer year ---------- */
+  var yearEl = $('#year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  refreshIcons();
+})();
+</script>
+</body>
+</html>

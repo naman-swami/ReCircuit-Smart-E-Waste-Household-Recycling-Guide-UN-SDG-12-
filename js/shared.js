@@ -422,7 +422,8 @@ function initCommandPalette() {
     { label: 'Urban Mine & Right-to-Repair Calculator', sub: 'Model Gold, Copper, Cobalt & avoided CO₂e', href: 'calculator.html', icon: 'calculator' },
     { label: '15-Second Triage & Red Box Emergency', sub: 'Swollen lithium-ion containment protocol', href: 'triage.html', icon: 'flame' },
     { label: 'Drop-Off Manifest & 12 Certified Hubs', sub: 'Print dispatch slip & find CPCB / EPA / WEEE recyclers', href: 'dropoff.html', icon: 'map-pin' },
-    { label: 'Wish-Cycling Myth-Buster Quiz', sub: '6 real-world UN SDG 12 scenarios', href: 'quiz.html', icon: 'award' }
+    { label: 'Wish-Cycling Myth-Buster Quiz', sub: '6 real-world UN SDG 12 scenarios', href: 'quiz.html', icon: 'award' },
+    { label: 'ReCircuit Android App (Verified APK)', sub: 'Download APK (1.35 MB), verify SHA-256 & install guide', href: 'android.html', icon: 'smartphone' }
   ];
 
   function renderCmd(q) {
