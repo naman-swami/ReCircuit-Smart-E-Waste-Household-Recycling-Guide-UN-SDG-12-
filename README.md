@@ -8,30 +8,6 @@ ReCircuit is an open-source, client-side circular intelligence platform aligned 
 
 ---
 
-## 📸 Project Interface & Screenshots
-
-### 1. UN SDG 12 Hub & Live Global Telemetry (`index.html`)
-Live global indicators tracking 62M tonnes of annual e-waste, $91B in lost critical minerals, and a 100× urban ore concentration multiplier.
-![ReCircuit Homepage](screenshots/screenshot1_homepage_sdg12.png)
-
-### 2. Smart Item Directory with 36 Specialized Recyclables (`lookup.html`)
-Complete chemical hazards, recoverable critical minerals (Au, Ag, Cu, Co, Li, Nd), NIST SP 800-88 data sanitization checklists, and regional law tags (CPCB 2022, EPA RCRA, EU WEEE).
-![Smart Item Directory](screenshots/screenshot2_smart_directory.png)
-
-### 3. Urban Mine & Right-to-Repair Impact Engine (`calculator.html`)
-Scientific mathematical calculators quantifying precious metals yield, avoided primary ore blasting, and net carbon avoided through lifespan extension.
-![Urban Mine Calculator](screenshots/screenshot3_urban_mine_calculator.png)
-
-### 4. 15-Second Triage & Red Box Battery Thermal Protocol (`triage.html`)
-A rapid 4-step diagnostic wizard paired with life-safety containment protocols for swollen, bulging, and hissing lithium-ion batteries.
-![Triage & Thermal Emergency](screenshots/screenshot4_thermal_emergency.png)
-
-### 5. Certified Drop-Off Manifest & Recycler Hubs (`dropoff.html`)
-Dynamic collection box manifest persisted across sessions via `localStorage`, 1-click printable dispatch labels, and 12 verified facilities across India, USA, and Global/EU.
-![Drop-Off Manifest & Hubs](screenshots/screenshot5_dropoff_manifest.png)
-
----
-
 ## 🌍 The Global Crisis: Why ReCircuit Exists
 
 Global electronic waste is growing 5× faster than documented formal recycling:

@@ -6,6 +6,7 @@
 
 # Keep Android App source private (only compiled APK is published)
 ReCircuit-Android-App/
+screenshots/
 
 # OS metadata
 .DS_Store
