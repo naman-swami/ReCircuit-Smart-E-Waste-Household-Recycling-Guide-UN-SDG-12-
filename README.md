@@ -117,12 +117,7 @@ python -m http.server 8080
 ```
 Open `http://localhost:8080/index.html`.
 
-### Deploy on Netlify (1 Click):
-1. Download or locate `ReCircuit-Netlify-Deploy.zip`.
-2. Go to [app.netlify.com/drop](https://app.netlify.com/drop).
-3. Drag & drop `ReCircuit-Netlify-Deploy.zip`. Your site goes live instantly with a free SSL subdomain.
 
----
 
 ## 📜 Regulatory Standards & Sources
 
